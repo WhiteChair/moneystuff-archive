@@ -2,7 +2,7 @@
   {
     "theme": "OpenAI / AI",
     "recent_90": 24,
-    "recent_30": 11,
+    "recent_30": 10,
     "total": 183,
     "heat_ratio": 4.26,
     "articles": [
@@ -274,7 +274,7 @@
   {
     "theme": "M&A / Mergers",
     "recent_90": 11,
-    "recent_30": 3,
+    "recent_30": 2,
     "total": 396,
     "heat_ratio": 0.9,
     "articles": [
@@ -424,7 +424,7 @@
   {
     "theme": "Bankruptcy",
     "recent_90": 3,
-    "recent_30": 1,
+    "recent_30": 0,
     "total": 195,
     "heat_ratio": 0.5,
     "articles": [
