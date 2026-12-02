@@ -1,10 +1,10 @@
 [
   {
     "theme": "OpenAI / AI",
-    "recent_90": 24,
+    "recent_90": 23,
     "recent_30": 10,
     "total": 183,
-    "heat_ratio": 4.26,
+    "heat_ratio": 4.09,
     "articles": [
       {
         "d": "2026-11-24",
@@ -35,10 +35,10 @@
   },
   {
     "theme": "Options / Derivatives",
-    "recent_90": 15,
+    "recent_90": 14,
     "recent_30": 2,
     "total": 151,
-    "heat_ratio": 3.23,
+    "heat_ratio": 3.02,
     "articles": [
       {
         "d": "2026-11-04",
@@ -170,11 +170,45 @@
     ]
   },
   {
+    "theme": "Crypto / Blockchain",
+    "recent_90": 20,
+    "recent_30": 8,
+    "total": 570,
+    "heat_ratio": 1.14,
+    "articles": [
+      {
+        "d": "2026-12-01",
+        "t": "All the Bonds Are for AI",
+        "u": "https://newsletterhunt.com/emails/569786"
+      },
+      {
+        "d": "2026-11-30",
+        "t": "You Can Naked Short at Night",
+        "u": "https://newsletterhunt.com/emails/568599"
+      },
+      {
+        "d": "2026-11-24",
+        "t": "Anthropic Drops",
+        "u": "https://newsletterhunt.com/emails/562527"
+      },
+      {
+        "d": "2026-11-17",
+        "t": "The Agents Will Trade the Bonds",
+        "u": "https://newsletterhunt.com/emails/555596"
+      },
+      {
+        "d": "2026-11-06",
+        "t": "The Podcast: Friend Acquisition Rate",
+        "u": "https://newsletterhunt.com/emails/545366"
+      }
+    ]
+  },
+  {
     "theme": "Insider Trading",
-    "recent_90": 6,
+    "recent_90": 5,
     "recent_30": 2,
     "total": 148,
-    "heat_ratio": 1.32,
+    "heat_ratio": 1.1,
     "articles": [
       {
         "d": "2026-11-18",
@@ -204,79 +238,11 @@
     ]
   },
   {
-    "theme": "Crypto / Blockchain",
-    "recent_90": 19,
-    "recent_30": 7,
-    "total": 569,
-    "heat_ratio": 1.09,
-    "articles": [
-      {
-        "d": "2026-11-30",
-        "t": "You Can Naked Short at Night",
-        "u": "https://newsletterhunt.com/emails/568599"
-      },
-      {
-        "d": "2026-11-24",
-        "t": "Anthropic Drops",
-        "u": "https://newsletterhunt.com/emails/562527"
-      },
-      {
-        "d": "2026-11-17",
-        "t": "The Agents Will Trade the Bonds",
-        "u": "https://newsletterhunt.com/emails/555596"
-      },
-      {
-        "d": "2026-11-06",
-        "t": "The Podcast: Friend Acquisition Rate",
-        "u": "https://newsletterhunt.com/emails/545366"
-      },
-      {
-        "d": "2026-11-05",
-        "t": "Financial Predictionization",
-        "u": "https://newsletterhunt.com/emails/544640"
-      }
-    ]
-  },
-  {
-    "theme": "Legal / Courts",
-    "recent_90": 6,
-    "recent_30": 2,
-    "total": 189,
-    "heat_ratio": 1.03,
-    "articles": [
-      {
-        "d": "2026-11-30",
-        "t": "You Can Naked Short at Night",
-        "u": "https://newsletterhunt.com/emails/568599"
-      },
-      {
-        "d": "2026-11-04",
-        "t": "The Midterm Predictions Were Good",
-        "u": "https://newsletterhunt.com/emails/543914"
-      },
-      {
-        "d": "2026-10-13",
-        "t": "They Found Some Walter Victims",
-        "u": "https://newsletterhunt.com/emails/526424"
-      },
-      {
-        "d": "2026-10-12",
-        "t": "Don\u2019t Bet Against the Sports Bets",
-        "u": "https://newsletterhunt.com/emails/525467"
-      },
-      {
-        "d": "2026-09-22",
-        "t": "Who Cares If a Merger Is Fair?",
-        "u": "https://newsletterhunt.com/emails/504624"
-      }
-    ]
-  },
-  {
     "theme": "IPOs / Capital Markets",
     "recent_90": 7,
     "recent_30": 3,
     "total": 231,
-    "heat_ratio": 0.98,
+    "heat_ratio": 0.99,
     "articles": [
       {
         "d": "2026-11-20",
@@ -307,11 +273,16 @@
   },
   {
     "theme": "M&A / Mergers",
-    "recent_90": 11,
-    "recent_30": 2,
-    "total": 396,
-    "heat_ratio": 0.9,
+    "recent_90": 12,
+    "recent_30": 3,
+    "total": 397,
+    "heat_ratio": 0.98,
     "articles": [
+      {
+        "d": "2026-12-01",
+        "t": "All the Bonds Are for AI",
+        "u": "https://newsletterhunt.com/emails/569786"
+      },
       {
         "d": "2026-11-20",
         "t": "The Podcast: Fakeovers",
@@ -331,20 +302,49 @@
         "d": "2026-10-27",
         "t": "Musk\u2019s Mars Merger Pay",
         "u": "https://newsletterhunt.com/emails/537413"
+      }
+    ]
+  },
+  {
+    "theme": "Legal / Courts",
+    "recent_90": 5,
+    "recent_30": 2,
+    "total": 189,
+    "heat_ratio": 0.86,
+    "articles": [
+      {
+        "d": "2026-11-30",
+        "t": "You Can Naked Short at Night",
+        "u": "https://newsletterhunt.com/emails/568599"
       },
       {
-        "d": "2026-10-22",
-        "t": "Zuckerberg Wants to Keep His Votes",
-        "u": "https://newsletterhunt.com/emails/533488"
+        "d": "2026-11-04",
+        "t": "The Midterm Predictions Were Good",
+        "u": "https://newsletterhunt.com/emails/543914"
+      },
+      {
+        "d": "2026-10-13",
+        "t": "They Found Some Walter Victims",
+        "u": "https://newsletterhunt.com/emails/526424"
+      },
+      {
+        "d": "2026-10-12",
+        "t": "Don\u2019t Bet Against the Sports Bets",
+        "u": "https://newsletterhunt.com/emails/525467"
+      },
+      {
+        "d": "2026-09-22",
+        "t": "Who Cares If a Merger Is Fair?",
+        "u": "https://newsletterhunt.com/emails/504624"
       }
     ]
   },
   {
     "theme": "Securities Fraud",
-    "recent_90": 14,
+    "recent_90": 13,
     "recent_30": 6,
     "total": 514,
-    "heat_ratio": 0.89,
+    "heat_ratio": 0.82,
     "articles": [
       {
         "d": "2026-11-23",
@@ -389,10 +389,10 @@
   },
   {
     "theme": "Regulation / SEC",
-    "recent_90": 11,
+    "recent_90": 10,
     "recent_30": 2,
     "total": 625,
-    "heat_ratio": 0.57,
+    "heat_ratio": 0.52,
     "articles": [
       {
         "d": "2026-11-18",
@@ -422,6 +422,30 @@
     ]
   },
   {
+    "theme": "Bankruptcy",
+    "recent_90": 3,
+    "recent_30": 1,
+    "total": 196,
+    "heat_ratio": 0.5,
+    "articles": [
+      {
+        "d": "2026-12-01",
+        "t": "All the Bonds Are for AI",
+        "u": "https://newsletterhunt.com/emails/569786"
+      },
+      {
+        "d": "2026-10-29",
+        "t": "Run on the Law Firm",
+        "u": "https://newsletterhunt.com/emails/539195"
+      },
+      {
+        "d": "2026-09-03",
+        "t": "The Clippers Got Some Consulting",
+        "u": "https://newsletterhunt.com/emails/484349"
+      }
+    ]
+  },
+  {
     "theme": "Fed / Central Banks",
     "recent_90": 2,
     "recent_30": 0,
@@ -437,25 +461,6 @@
         "d": "2026-09-09",
         "t": "AAA AI",
         "u": "https://newsletterhunt.com/emails/494579"
-      }
-    ]
-  },
-  {
-    "theme": "Bankruptcy",
-    "recent_90": 2,
-    "recent_30": 0,
-    "total": 195,
-    "heat_ratio": 0.33,
-    "articles": [
-      {
-        "d": "2026-10-29",
-        "t": "Run on the Law Firm",
-        "u": "https://newsletterhunt.com/emails/539195"
-      },
-      {
-        "d": "2026-09-03",
-        "t": "The Clippers Got Some Consulting",
-        "u": "https://newsletterhunt.com/emails/484349"
       }
     ]
   }
