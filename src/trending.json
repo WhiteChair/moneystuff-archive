@@ -1,11 +1,16 @@
 [
   {
     "theme": "OpenAI / AI",
-    "recent_90": 23,
+    "recent_90": 24,
     "recent_30": 10,
-    "total": 183,
-    "heat_ratio": 4.09,
+    "total": 184,
+    "heat_ratio": 4.24,
     "articles": [
+      {
+        "d": "2026-12-03",
+        "t": "You Don\u2019t Have to Vote Your Stock",
+        "u": "https://newsletterhunt.com/emails/572096"
+      },
       {
         "d": "2026-11-24",
         "t": "Anthropic Drops",
@@ -25,11 +30,6 @@
         "d": "2026-11-17",
         "t": "The Agents Will Trade the Bonds",
         "u": "https://newsletterhunt.com/emails/555596"
-      },
-      {
-        "d": "2026-11-16",
-        "t": "People Miss Jensen Huang Already",
-        "u": "https://newsletterhunt.com/emails/554672"
       }
     ]
   },
@@ -104,7 +104,7 @@
   {
     "theme": "Musk / Tesla / SpaceX",
     "recent_90": 21,
-    "recent_30": 9,
+    "recent_30": 8,
     "total": 519,
     "heat_ratio": 1.32,
     "articles": [
@@ -136,11 +136,45 @@
     ]
   },
   {
+    "theme": "Crypto / Blockchain",
+    "recent_90": 21,
+    "recent_30": 8,
+    "total": 572,
+    "heat_ratio": 1.19,
+    "articles": [
+      {
+        "d": "2026-12-03",
+        "t": "You Don\u2019t Have to Vote Your Stock",
+        "u": "https://newsletterhunt.com/emails/572096"
+      },
+      {
+        "d": "2026-12-02",
+        "t": "The Muni Bond Rates Were Too High",
+        "u": "https://newsletterhunt.com/emails/570908"
+      },
+      {
+        "d": "2026-12-01",
+        "t": "All the Bonds Are for AI",
+        "u": "https://newsletterhunt.com/emails/569786"
+      },
+      {
+        "d": "2026-11-30",
+        "t": "You Can Naked Short at Night",
+        "u": "https://newsletterhunt.com/emails/568599"
+      },
+      {
+        "d": "2026-11-24",
+        "t": "Anthropic Drops",
+        "u": "https://newsletterhunt.com/emails/562527"
+      }
+    ]
+  },
+  {
     "theme": "Hedge Funds / PE",
-    "recent_90": 10,
+    "recent_90": 9,
     "recent_30": 0,
     "total": 261,
-    "heat_ratio": 1.25,
+    "heat_ratio": 1.12,
     "articles": [
       {
         "d": "2026-10-20",
@@ -166,40 +200,6 @@
         "d": "2026-10-05",
         "t": "Mergers and Acqui-hires",
         "u": "https://newsletterhunt.com/emails/519395"
-      }
-    ]
-  },
-  {
-    "theme": "Crypto / Blockchain",
-    "recent_90": 20,
-    "recent_30": 8,
-    "total": 571,
-    "heat_ratio": 1.14,
-    "articles": [
-      {
-        "d": "2026-12-02",
-        "t": "The Muni Bond Rates Were Too High",
-        "u": "https://newsletterhunt.com/emails/570908"
-      },
-      {
-        "d": "2026-12-01",
-        "t": "All the Bonds Are for AI",
-        "u": "https://newsletterhunt.com/emails/569786"
-      },
-      {
-        "d": "2026-11-30",
-        "t": "You Can Naked Short at Night",
-        "u": "https://newsletterhunt.com/emails/568599"
-      },
-      {
-        "d": "2026-11-24",
-        "t": "Anthropic Drops",
-        "u": "https://newsletterhunt.com/emails/562527"
-      },
-      {
-        "d": "2026-11-17",
-        "t": "The Agents Will Trade the Bonds",
-        "u": "https://newsletterhunt.com/emails/555596"
       }
     ]
   },
@@ -389,11 +389,16 @@
   },
   {
     "theme": "Regulation / SEC",
-    "recent_90": 11,
-    "recent_30": 3,
-    "total": 626,
-    "heat_ratio": 0.57,
+    "recent_90": 12,
+    "recent_30": 4,
+    "total": 627,
+    "heat_ratio": 0.62,
     "articles": [
+      {
+        "d": "2026-12-03",
+        "t": "You Don\u2019t Have to Vote Your Stock",
+        "u": "https://newsletterhunt.com/emails/572096"
+      },
       {
         "d": "2026-12-02",
         "t": "The Muni Bond Rates Were Too High",
@@ -413,11 +418,6 @@
         "d": "2026-10-23",
         "t": "The Podcast: Tice Brown",
         "u": "https://newsletterhunt.com/emails/534311"
-      },
-      {
-        "d": "2026-10-16",
-        "t": "The Podcast: Release Me From This Demon",
-        "u": "https://newsletterhunt.com/emails/528965"
       }
     ]
   },
