@@ -4,7 +4,7 @@
     "recent_90": 24,
     "recent_30": 10,
     "total": 184,
-    "heat_ratio": 4.24,
+    "heat_ratio": 4.25,
     "articles": [
       {
         "d": "2026-12-03",
@@ -36,7 +36,7 @@
   {
     "theme": "Options / Derivatives",
     "recent_90": 14,
-    "recent_30": 1,
+    "recent_30": 0,
     "total": 151,
     "heat_ratio": 3.02,
     "articles": [
@@ -72,7 +72,7 @@
     "recent_90": 5,
     "recent_30": 2,
     "total": 121,
-    "heat_ratio": 1.34,
+    "heat_ratio": 1.35,
     "articles": [
       {
         "d": "2026-11-16",
@@ -140,7 +140,7 @@
     "recent_90": 21,
     "recent_30": 8,
     "total": 572,
-    "heat_ratio": 1.19,
+    "heat_ratio": 1.2,
     "articles": [
       {
         "d": "2026-12-03",
@@ -240,7 +240,7 @@
   {
     "theme": "Legal / Courts",
     "recent_90": 6,
-    "recent_30": 3,
+    "recent_30": 2,
     "total": 190,
     "heat_ratio": 1.03,
     "articles": [
@@ -341,11 +341,16 @@
   },
   {
     "theme": "Securities Fraud",
-    "recent_90": 13,
+    "recent_90": 14,
     "recent_30": 5,
-    "total": 514,
-    "heat_ratio": 0.82,
+    "total": 515,
+    "heat_ratio": 0.89,
     "articles": [
+      {
+        "d": "2026-12-04",
+        "t": "Alpha Never Sleeps",
+        "u": "https://newsletterhunt.com/emails/573219"
+      },
       {
         "d": "2026-11-23",
         "t": "Jensen\u2019s Candor Is Satisfactory Now",
@@ -365,11 +370,6 @@
         "d": "2026-11-09",
         "t": "Is the Nvidia Affair Securities Fraud?",
         "u": "https://newsletterhunt.com/emails/548072"
-      },
-      {
-        "d": "2026-11-04",
-        "t": "The Midterm Predictions Were Good",
-        "u": "https://newsletterhunt.com/emails/543914"
       }
     ]
   },
