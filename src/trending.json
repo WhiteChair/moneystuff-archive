@@ -2,7 +2,7 @@
   {
     "theme": "OpenAI / AI",
     "recent_90": 24,
-    "recent_30": 10,
+    "recent_30": 9,
     "total": 184,
     "heat_ratio": 4.25,
     "articles": [
@@ -138,7 +138,7 @@
   {
     "theme": "Crypto / Blockchain",
     "recent_90": 21,
-    "recent_30": 8,
+    "recent_30": 7,
     "total": 572,
     "heat_ratio": 1.2,
     "articles": [
@@ -390,7 +390,7 @@
   {
     "theme": "Regulation / SEC",
     "recent_90": 12,
-    "recent_30": 4,
+    "recent_30": 3,
     "total": 627,
     "heat_ratio": 0.62,
     "articles": [
