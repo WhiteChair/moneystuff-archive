@@ -137,10 +137,10 @@
   },
   {
     "theme": "Crypto / Blockchain",
-    "recent_90": 21,
+    "recent_90": 20,
     "recent_30": 6,
     "total": 572,
-    "heat_ratio": 1.2,
+    "heat_ratio": 1.14,
     "articles": [
       {
         "d": "2026-12-03",
@@ -166,40 +166,6 @@
         "d": "2026-11-24",
         "t": "Anthropic Drops",
         "u": "https://newsletterhunt.com/emails/562527"
-      }
-    ]
-  },
-  {
-    "theme": "Hedge Funds / PE",
-    "recent_90": 9,
-    "recent_30": 0,
-    "total": 261,
-    "heat_ratio": 1.12,
-    "articles": [
-      {
-        "d": "2026-10-20",
-        "t": "Someone Has to Take the AI Risk",
-        "u": "https://newsletterhunt.com/emails/531968"
-      },
-      {
-        "d": "2026-10-15",
-        "t": "Private Markets Are the New AI Markets",
-        "u": "https://newsletterhunt.com/emails/528074"
-      },
-      {
-        "d": "2026-10-07",
-        "t": "ESG Gets More Illegal",
-        "u": "https://newsletterhunt.com/emails/521309"
-      },
-      {
-        "d": "2026-10-06",
-        "t": "Treasury Futures Might Switch",
-        "u": "https://newsletterhunt.com/emails/520287"
-      },
-      {
-        "d": "2026-10-05",
-        "t": "Mergers and Acqui-hires",
-        "u": "https://newsletterhunt.com/emails/519395"
       }
     ]
   },
@@ -238,40 +204,6 @@
     ]
   },
   {
-    "theme": "M&A / Mergers",
-    "recent_90": 13,
-    "recent_30": 3,
-    "total": 398,
-    "heat_ratio": 1.06,
-    "articles": [
-      {
-        "d": "2026-12-07",
-        "t": "The Stock Market Is Open Late Now",
-        "u": "https://newsletterhunt.com/emails/576089"
-      },
-      {
-        "d": "2026-12-01",
-        "t": "All the Bonds Are for AI",
-        "u": "https://newsletterhunt.com/emails/569786"
-      },
-      {
-        "d": "2026-11-20",
-        "t": "The Podcast: Fakeovers",
-        "u": "https://newsletterhunt.com/emails/558830"
-      },
-      {
-        "d": "2026-11-06",
-        "t": "The Podcast: Friend Acquisition Rate",
-        "u": "https://newsletterhunt.com/emails/545366"
-      },
-      {
-        "d": "2026-10-29",
-        "t": "Run on the Law Firm",
-        "u": "https://newsletterhunt.com/emails/539195"
-      }
-    ]
-  },
-  {
     "theme": "Legal / Courts",
     "recent_90": 6,
     "recent_30": 2,
@@ -306,6 +238,40 @@
     ]
   },
   {
+    "theme": "Hedge Funds / PE",
+    "recent_90": 8,
+    "recent_30": 0,
+    "total": 261,
+    "heat_ratio": 1.0,
+    "articles": [
+      {
+        "d": "2026-10-20",
+        "t": "Someone Has to Take the AI Risk",
+        "u": "https://newsletterhunt.com/emails/531968"
+      },
+      {
+        "d": "2026-10-15",
+        "t": "Private Markets Are the New AI Markets",
+        "u": "https://newsletterhunt.com/emails/528074"
+      },
+      {
+        "d": "2026-10-07",
+        "t": "ESG Gets More Illegal",
+        "u": "https://newsletterhunt.com/emails/521309"
+      },
+      {
+        "d": "2026-10-06",
+        "t": "Treasury Futures Might Switch",
+        "u": "https://newsletterhunt.com/emails/520287"
+      },
+      {
+        "d": "2026-10-05",
+        "t": "Mergers and Acqui-hires",
+        "u": "https://newsletterhunt.com/emails/519395"
+      }
+    ]
+  },
+  {
     "theme": "IPOs / Capital Markets",
     "recent_90": 7,
     "recent_30": 3,
@@ -336,6 +302,40 @@
         "d": "2026-10-26",
         "t": "Anthropic Raises Concerns",
         "u": "https://newsletterhunt.com/emails/536721"
+      }
+    ]
+  },
+  {
+    "theme": "M&A / Mergers",
+    "recent_90": 12,
+    "recent_30": 3,
+    "total": 398,
+    "heat_ratio": 0.98,
+    "articles": [
+      {
+        "d": "2026-12-07",
+        "t": "The Stock Market Is Open Late Now",
+        "u": "https://newsletterhunt.com/emails/576089"
+      },
+      {
+        "d": "2026-12-01",
+        "t": "All the Bonds Are for AI",
+        "u": "https://newsletterhunt.com/emails/569786"
+      },
+      {
+        "d": "2026-11-20",
+        "t": "The Podcast: Fakeovers",
+        "u": "https://newsletterhunt.com/emails/558830"
+      },
+      {
+        "d": "2026-11-06",
+        "t": "The Podcast: Friend Acquisition Rate",
+        "u": "https://newsletterhunt.com/emails/545366"
+      },
+      {
+        "d": "2026-10-29",
+        "t": "Run on the Law Firm",
+        "u": "https://newsletterhunt.com/emails/539195"
       }
     ]
   },
