@@ -2,7 +2,7 @@
   {
     "theme": "OpenAI / AI",
     "recent_90": 23,
-    "recent_30": 9,
+    "recent_30": 8,
     "total": 184,
     "heat_ratio": 4.08,
     "articles": [
@@ -68,40 +68,6 @@
     ]
   },
   {
-    "theme": "Musk / Tesla / SpaceX",
-    "recent_90": 22,
-    "recent_30": 10,
-    "total": 521,
-    "heat_ratio": 1.38,
-    "articles": [
-      {
-        "d": "2026-12-09",
-        "t": "What If the Stocks Are Fake?",
-        "u": "https://newsletterhunt.com/emails/578235"
-      },
-      {
-        "d": "2026-12-07",
-        "t": "The Stock Market Is Open Late Now",
-        "u": "https://newsletterhunt.com/emails/576089"
-      },
-      {
-        "d": "2026-11-30",
-        "t": "You Can Naked Short at Night",
-        "u": "https://newsletterhunt.com/emails/568599"
-      },
-      {
-        "d": "2026-11-24",
-        "t": "Anthropic Drops",
-        "u": "https://newsletterhunt.com/emails/562527"
-      },
-      {
-        "d": "2026-11-23",
-        "t": "Jensen\u2019s Candor Is Satisfactory Now",
-        "u": "https://newsletterhunt.com/emails/561504"
-      }
-    ]
-  },
-  {
     "theme": "Corporate Governance",
     "recent_90": 5,
     "recent_30": 2,
@@ -136,12 +102,51 @@
     ]
   },
   {
+    "theme": "Musk / Tesla / SpaceX",
+    "recent_90": 21,
+    "recent_30": 10,
+    "total": 521,
+    "heat_ratio": 1.31,
+    "articles": [
+      {
+        "d": "2026-12-09",
+        "t": "What If the Stocks Are Fake?",
+        "u": "https://newsletterhunt.com/emails/578235"
+      },
+      {
+        "d": "2026-12-07",
+        "t": "The Stock Market Is Open Late Now",
+        "u": "https://newsletterhunt.com/emails/576089"
+      },
+      {
+        "d": "2026-11-30",
+        "t": "You Can Naked Short at Night",
+        "u": "https://newsletterhunt.com/emails/568599"
+      },
+      {
+        "d": "2026-11-24",
+        "t": "Anthropic Drops",
+        "u": "https://newsletterhunt.com/emails/562527"
+      },
+      {
+        "d": "2026-11-23",
+        "t": "Jensen\u2019s Candor Is Satisfactory Now",
+        "u": "https://newsletterhunt.com/emails/561504"
+      }
+    ]
+  },
+  {
     "theme": "Crypto / Blockchain",
     "recent_90": 20,
-    "recent_30": 6,
-    "total": 572,
+    "recent_30": 7,
+    "total": 573,
     "heat_ratio": 1.14,
     "articles": [
+      {
+        "d": "2026-12-10",
+        "t": "You Can Text About Work Now",
+        "u": "https://newsletterhunt.com/emails/579391"
+      },
       {
         "d": "2026-12-03",
         "t": "You Don\u2019t Have to Vote Your Stock",
@@ -161,11 +166,6 @@
         "d": "2026-11-30",
         "t": "You Can Naked Short at Night",
         "u": "https://newsletterhunt.com/emails/568599"
-      },
-      {
-        "d": "2026-11-24",
-        "t": "Anthropic Drops",
-        "u": "https://newsletterhunt.com/emails/562527"
       }
     ]
   },
@@ -206,7 +206,7 @@
   {
     "theme": "Insider Trading",
     "recent_90": 5,
-    "recent_30": 2,
+    "recent_30": 1,
     "total": 148,
     "heat_ratio": 1.1,
     "articles": [
@@ -240,7 +240,7 @@
   {
     "theme": "Securities Fraud",
     "recent_90": 17,
-    "recent_30": 8,
+    "recent_30": 7,
     "total": 518,
     "heat_ratio": 1.07,
     "articles": [
@@ -268,6 +268,40 @@
         "d": "2026-11-23",
         "t": "Jensen\u2019s Candor Is Satisfactory Now",
         "u": "https://newsletterhunt.com/emails/561504"
+      }
+    ]
+  },
+  {
+    "theme": "M&A / Mergers",
+    "recent_90": 13,
+    "recent_30": 4,
+    "total": 399,
+    "heat_ratio": 1.06,
+    "articles": [
+      {
+        "d": "2026-12-10",
+        "t": "You Can Text About Work Now",
+        "u": "https://newsletterhunt.com/emails/579391"
+      },
+      {
+        "d": "2026-12-07",
+        "t": "The Stock Market Is Open Late Now",
+        "u": "https://newsletterhunt.com/emails/576089"
+      },
+      {
+        "d": "2026-12-01",
+        "t": "All the Bonds Are for AI",
+        "u": "https://newsletterhunt.com/emails/569786"
+      },
+      {
+        "d": "2026-11-20",
+        "t": "The Podcast: Fakeovers",
+        "u": "https://newsletterhunt.com/emails/558830"
+      },
+      {
+        "d": "2026-11-06",
+        "t": "The Podcast: Friend Acquisition Rate",
+        "u": "https://newsletterhunt.com/emails/545366"
       }
     ]
   },
@@ -307,10 +341,10 @@
   },
   {
     "theme": "Hedge Funds / PE",
-    "recent_90": 8,
+    "recent_90": 7,
     "recent_30": 0,
     "total": 261,
-    "heat_ratio": 1.0,
+    "heat_ratio": 0.87,
     "articles": [
       {
         "d": "2026-10-20",
@@ -340,46 +374,17 @@
     ]
   },
   {
-    "theme": "M&A / Mergers",
-    "recent_90": 12,
-    "recent_30": 3,
-    "total": 398,
-    "heat_ratio": 0.98,
-    "articles": [
-      {
-        "d": "2026-12-07",
-        "t": "The Stock Market Is Open Late Now",
-        "u": "https://newsletterhunt.com/emails/576089"
-      },
-      {
-        "d": "2026-12-01",
-        "t": "All the Bonds Are for AI",
-        "u": "https://newsletterhunt.com/emails/569786"
-      },
-      {
-        "d": "2026-11-20",
-        "t": "The Podcast: Fakeovers",
-        "u": "https://newsletterhunt.com/emails/558830"
-      },
-      {
-        "d": "2026-11-06",
-        "t": "The Podcast: Friend Acquisition Rate",
-        "u": "https://newsletterhunt.com/emails/545366"
-      },
-      {
-        "d": "2026-10-29",
-        "t": "Run on the Law Firm",
-        "u": "https://newsletterhunt.com/emails/539195"
-      }
-    ]
-  },
-  {
     "theme": "Regulation / SEC",
-    "recent_90": 14,
-    "recent_30": 5,
-    "total": 629,
-    "heat_ratio": 0.73,
+    "recent_90": 15,
+    "recent_30": 6,
+    "total": 630,
+    "heat_ratio": 0.78,
     "articles": [
+      {
+        "d": "2026-12-10",
+        "t": "You Can Text About Work Now",
+        "u": "https://newsletterhunt.com/emails/579391"
+      },
       {
         "d": "2026-12-09",
         "t": "What If the Stocks Are Fake?",
@@ -399,11 +404,6 @@
         "d": "2026-12-02",
         "t": "The Muni Bond Rates Were Too High",
         "u": "https://newsletterhunt.com/emails/570908"
-      },
-      {
-        "d": "2026-11-18",
-        "t": "A Lot of People Want Anthropic Stock",
-        "u": "https://newsletterhunt.com/emails/556685"
       }
     ]
   },
