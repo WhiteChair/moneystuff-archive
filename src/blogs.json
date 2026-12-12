@@ -348,5 +348,228 @@
   ],
   "conclusion": "The three accounts are not really in conflict; they are looking at different time horizons with different instruments. Levine asks whether the structure is legally sound and whether the funding can run, and concludes mostly yes and mostly no respectively. Gallagher asks whether the assets are riskier than what they replaced, and concludes yes by about a hundred basis points, mostly illiquidity, with the real problems more likely at the smaller firms nobody is writing about. Gober asks who is checking the numbers, and concludes nobody with the resources to do it properly.\n\nThe synthesis worth carrying is that these are three separate questions and only the first two have been answered. Part 2's conclusion held that the useful question is who promised what and can they be held to it. Part 3 adds a second one: who priced it, and who checked. A run is a fast failure and the industry has genuinely engineered against it. Mispricing is a slow failure, the industry's actual historical cause of death, and there is no surrender charge that protects against it.\n\nEisman's own position, after both interviews, is roughly that nothing has happened yet and that this proves less than people think. That seems right. It is also, word for word, what everyone said about the thing he is famous for noticing.",
   "key_insight": "Run risk is a fast failure and the industry has engineered against it. Mispricing is a slow failure, it is how life insurers have actually died before, and no surrender charge protects against it."
+ },
+ {
+  "slug": "jensen-huang-special",
+  "theme": "Corporate Governance",
+  "title": "Oh Jensen: What Matt Levine Learned From the Nvidia CEO Saga",
+  "subtitle": "Key-man risk, “everything is securities fraud,” and the strangest resignation in market history",
+  "publish_date": "2026-12-12",
+  "article_count": 22,
+  "intro": "For years, Matt Levine’s Nvidia coverage was mostly about money: Nvidia sells the chips, the AI boom buys them, and a startling share of Wall Street’s financing machinery exists to make sure customers can keep paying for them. Jensen Huang was the cheerful face of that story, the man whose appetite for fried chicken could move Korean poultry stocks.\n\nThen, in November 2026, the story changed. Nvidia opened an investigation into its chief executive after reports of an affair with an alleged Chinese spy, and then a second affair with an employee. Within days Huang had resigned, within two weeks he was reinstated, and the stock went down 11% and then up 31%. The Money Stuff Archive now holds a run of columns, from 9 November to 10 December, that read like a short course in corporate governance, securities law and key-man risk, all taught through one very expensive CEO.\n\nThis post walks through that run in order. It stays with what Matt actually wrote, and with the reporting he quotes, which the archive treats as allegations. The point is not the gossip. The point is what the episode reveals about what a CEO is worth, what a board is for, and why every bad thing a public company does can be dressed up as securities fraud.",
+  "sections": [
+   {
+    "heading": "Before the scandal: the Midas touch",
+    "quote": "Jensen Huang is not going to materially increase the revenue of a Korean poultry processor.",
+    "quote_title": "Coinbase Said Web3",
+    "quote_date": "2025-11-03",
+    "quote_url": "https://newsletterhunt.com/emails/206588",
+    "commentary": "To understand why a personal scandal could erase hundreds of billions of dollars, start with how markets treated Huang before it. In November 2025 Matt noted that investors had started treating every company touched by Nvidia or OpenAI as a winner. Photos of Huang eating fried chicken with the heads of Samsung Electronics and Hyundai Motor went viral in Seoul, and shares of rival chicken companies surged as much as 20%, with one poultry processor hitting its 30% daily limit.\n\nMatt’s point was that this was a pleasant accident, not a fundamental. Huang is one man, and there is only so much chicken he can eat. But the episode shows how much market imagination had been loaded onto one person. In August 2026 the same dynamic showed up in much bigger form, when Apollo, Blackstone, BlackRock, Brookfield, Goldman Sachs and KKR announced a coalition to source $500 billion of financing for Nvidia customers, a deal Huang said he had pitched to just six firms and that none turned down (Matt’s column “Pick-and-Shovel Seller Financing,” 11 August 2026). A company that central, run by a man that central, has a lot riding on him."
+   },
+   {
+    "heading": "How one CEO becomes a $400 billion line item",
+    "quote": "And so, if Jensen Huang has an affair with an alleged Chinese spy, could that affair reduce the present value of Nvidia Corp.’s future profits by $400 billion? Easily!",
+    "quote_title": "Is the Nvidia Affair Securities Fraud?",
+    "quote_date": "2026-11-09",
+    "quote_url": "https://newsletterhunt.com/emails/548072",
+    "commentary": "Matt’s first column on the affair opens with something that has nothing to do with affairs. He sketches the basic job of an investor in 2026: build a model of how much will be spent on AI (his round number is $4 trillion a year in about five years), who will capture it, and when. Then he points out that this model is full of sliders, and that a scandal can move the sliders.\n\nThe Bloomberg report he quotes has Nvidia shares sliding as much as 8.8% on the Monday after Huang disclosed the relationship in a memo to employees, at one point erasing almost $400 billion in market value. Bernstein’s Stacy Rasgon is quoted saying Huang “IS Nvidia” and, supposedly, has 60 direct reports. Matt adds the second-order stories: export controls, the alleged spy’s role in buying chips for a Singaporean neocloud, and Huang’s role as a prominent voice against slowing down frontier AI. None of these is a crisp causal chain, but as he puts it, a 1% increase in the probability of any of them really is worth tens of billions of dollars."
+   },
+   {
+    "heading": "Everything is securities fraud (even this)",
+    "quote": "If a CEO has an affair that knocks hundreds of billions of dollars off the stock price, shareholder plaintiffs’ lawyers are going to demand a cut.",
+    "quote_title": "Is the Nvidia Affair Securities Fraud?",
+    "quote_date": "2026-11-09",
+    "quote_url": "https://newsletterhunt.com/emails/548072",
+    "commentary": "The same column has the shortest legal analysis in the archive. Matt’s running joke is that every bad thing a public company does can be characterized as securities fraud: the company did a bad thing, did not warn shareholders it might, the stock dropped, and so the shareholders were “defrauded.” The same column includes a press release, issued at 9:04 a.m. that day by a shareholder-rights law firm, announcing an investigation on behalf of Nvidia investors.\n\nOn 7 December he came back to it more carefully, because the question had become less funny. Is it securities fraud securities fraud? Did the affairs touch the financial statements? His two candidate theories were the generic one (a CEO who is dishonest about his affairs is more likely to be dishonest about results) and a specific one tied to the Financial Times reporting that Nvidia had stopped disclosing the scale of its Singapore business, which at the time accounted for almost half of its worldwide revenue. Then on 10 December, Nvidia filed its quarterly report. The financial figures did not change from the mid-November earnings release. As Matt put it, there had been a slim theoretical risk, and so far, nope."
+   },
+   {
+    "heading": "The board had to do something",
+    "quote": "In practice, boards of directors sometimes do need to choose between good governance and shareholder returns.",
+    "quote_title": "Nvidia’s Board Had to Do Something",
+    "quote_date": "2026-11-12",
+    "quote_url": "https://newsletterhunt.com/emails/550976",
+    "commentary": "By 12 November, Huang was out. Nvidia’s chief financial officer, Colette Kress, was named interim CEO, and the board, which had never had a chair, appointed Harvey Jones, 73, to the role. Nvidia’s stock fell more than 11% to $155.13, shaving about $450 billion off its market value. A later Nvidia filing said Huang resigned on 11 November for violating the company’s code of conduct and conflict-of-interest policy.\n\nMatt’s framing is that governance is supposed to be about keeping managers from becoming bandits so shareholders can get paid. But he notes that in the real world the biggest shareholder returns often come from idiosyncratic people who do not react well to supervision, and he uses Tesla and SpaceX as examples. Nvidia’s board faced exactly that tradeoff, and for once it picked governance over the share price. “They chose to fire him,” he writes, “and the stock went down.”"
+   },
+   {
+    "heading": "The CEO who was fired and rehired",
+    "quote": "There seems to be a view that certain actions — having an affair with an alleged spy, having an affair with a subordinate, having another affair with another subordinate — are disqualifying, in the sense that, if a CEO does them, the board has no choice but to remove him.",
+    "quote_title": "Jensen’s Candor Is Satisfactory Now",
+    "quote_date": "2026-11-23",
+    "quote_url": "https://newsletterhunt.com/emails/561504",
+    "commentary": "Less than two weeks after the ouster, the board reinstated Huang as president and CEO. The company said it acted after input from “senior levels of the United States government,” and Nvidia shares gained more than 31%. Matt’s column notes the awkward position of Joon Kim, the Wachtell Lipton partner hired on 10 November to run an independent investigation, whose implicit job description changed from “find as many affairs as possible” to “One assumes that he’s going through the draft today hastily deleting affairs.”\n\nThe deeper point is the logic of the rule. If the rule is “If your CEO does X, you have to fire him,” that tells you nothing about what happens next, and the next step is to hire the most qualified candidate, which may be the person you just fired. “Misconduct in his previous job (as CEO of Nvidia) is not disqualifying for his next job (as CEO of Nvidia).” It is a joke, but a precise one: a rule that is satisfied by a firing and then ignored is a ritual, not a standard."
+   },
+   {
+    "heading": "A rule that is lawless and also pointless",
+    "quote": "a merely technical rule like “you have to demonstrate zero tolerance for X by firing your CEO for doing it, but you don’t actually care about X so you can bring him right back” is lawless and also pointless.",
+    "quote_title": "Anthropic Drops",
+    "quote_date": "2026-11-24",
+    "quote_url": "https://newsletterhunt.com/emails/562527",
+    "commentary": "The next day Matt came back to it, this time with less amusement. Nvidia’s stock was up about 31% on the news of Huang’s return and the Nasdaq 100 was up almost 7%, so the market had clearly voted. But he said he had missed that US Treasury Secretary Scott Bessent had endorsed the technicality: a week earlier Bessent had said Nvidia needed “a dramatic shake-up” and should “go outside the company” for a new CEO, and after Donald Trump decided to bring Huang back, he told CBS that “Jensen is on the outside now.”\n\nMatt’s conclusion: “If you don’t care about X, don’t fire him; if you do care, care for real.” Governance that can be satisfied by theatre is not governance. And the broader signal is that the question of who runs the world’s most important chip company had, at least for a few weeks, become a question for the White House as much as the board."
+   },
+   {
+    "heading": "Why Musk, Altman and Amodei would not have been fired",
+    "quote": "What if Elon Musk got caught having affairs with a spy and a subordinate? Come on! SpaceX’s governance structure is set up so that Musk controls the company and the board and nobody can do anything about anything.",
+    "quote_title": "People Miss Jensen Huang Already",
+    "quote_date": "2026-11-16",
+    "quote_url": "https://newsletterhunt.com/emails/554672",
+    "commentary": "The 16 November column is a thought experiment: run the same scandal through other AI companies and see what happens. At Anthropic, a seven-member board, three seats chosen by a long-term benefit trust and three by the co-founders, would weigh the views of employees and founders against its mission. At OpenAI, Matt suspects the board would hardly dare, given that the last one fired Sam Altman in 2023 and “That lasted like a weekend.” At SpaceX, nobody could do anything.\n\nNvidia’s board, by contrast, was a conventional public-company board that had never even had a chair until the crisis. That is the real governance lesson of the episode: a board with real power has to make a real choice, and the choice costs money. The companies whose boards cannot fire the CEO are not safer. They have just made the decision in advance."
+   },
+   {
+    "heading": "The price of a second chance",
+    "quote": "Huang owns about 811 million shares of Nvidia, worth more than $100 billion at today’s prices, so reducing his pay by $36,299,999 costs him around 3.6 basis points of his wealth.",
+    "quote_title": "You Can Text About Work Now",
+    "quote_date": "2026-12-10",
+    "quote_url": "https://newsletterhunt.com/emails/579391",
+    "commentary": "The final entry in the run, on 10 December, is about the bill. A new Nvidia filing said Huang forfeited about $189 million of unvested equity when he resigned, and that after his reinstatement his base salary was reduced to $1 through fiscal 2028, with no cash incentive plan and no new equity awards in the March 2027 compensation cycle. Meanwhile four executives, including Kress, each got $15 million retention awards for steering the company through the turmoil.\n\nMatt’s arithmetic is the best line: some personal-finance advice treats one basis point of your wealth as the threshold for a trivial financial decision, so a pay cut of 3.6 basis points is “a bit more than that, then.” Including the forfeited equity, about 0.19% of his wealth. The sentence is funny, but it also reflects a serious idea. For a founder whose wealth sits almost entirely in the company’s stock, salary is not where discipline comes from. The stock itself is the incentive, and the market, not the compensation committee, is the real disciplinarian."
+   }
+  ],
+  "conclusion": "The Nvidia saga is a very large example of a very old question: what is a company’s value, and who gets to decide when one person’s conduct changes it? Matt’s answers across these columns are consistent. A CEO can be worth hundreds of billions of dollars when the company’s stock is a bet on a single strategy and a single strategist. A board has to treat serious misconduct as serious, even when the stock punishes it. And a rule that can be satisfied by firing and then rehiring someone is not a rule.\n\nIt is also a reminder of how far “everything is securities fraud” can stretch. By 10 December, the quarterly report had shown that the financial statements were unchanged, and the securities-fraud theory had settled back into what it always was: a joke that plaintiffs’ lawyers take seriously.\n\nAs always with the archive, this post follows Matt’s reading of the reporting available at the time. The allegations are exactly that, and the investigations Matt mentions had not concluded when these columns were written.",
+  "key_insight": "When a company’s value rests on one person, that person’s private life becomes a financial variable, and the board’s hardest job is deciding whether it is governing or just reacting."
+ },
+ {
+  "slug": "tokenized-assets-for-boomers",
+  "theme": "Crypto / Blockchain",
+  "title": "Tokenized Assets for Boomers: What Matt Levine Says You Already Own",
+  "subtitle": "Street name, the clearinghouse, and what a “token” actually is, in plain English",
+  "publish_date": "2026-12-12",
+  "article_count": 91,
+  "intro": "If you have owned stocks, mutual funds or ETFs for a few decades, you may have noticed that Wall Street has started saying “tokenized” in the tone it once used for “cloud” and “digital transformation.” The word shows up in press releases from the New York Stock Exchange, Nasdaq, Robinhood and BlackRock. It is usually followed by a promise of faster, cheaper, always-on markets.\n\nMatt Levine has been explaining tokenization in Money Stuff since 2025, and the archive makes it simple to see his main move: before you ask what the new thing is, ask what the old thing was. Most people who “own stock” do not hold a certificate and do not appear on the company’s books. They hold an entry at a broker, which holds an entry at a depository, which holds the shares. Tokenization is a proposal to change some of those ledgers, and the interesting question is which one, and who benefits.\n\nThis post is a guide for investors who learned markets the old way. It is not investment advice. It is a tour of what Matt has written, in the order that makes the most sense if you are starting from a brokerage statement.",
+  "sections": [
+   {
+    "heading": "What you own now: an entry in a chain of ledgers",
+    "quote": "If you own stock, what you own is an entry on the ledger of your brokerage, and what your brokerage owns is an entry on the ledger of DTC, and what DTC owns is the stock.",
+    "quote_title": "Robinhood Tokenized AMC",
+    "quote_date": "2026-09-08",
+    "quote_url": "https://newsletterhunt.com/emails/492898",
+    "commentary": "This sentence is the foundation for everything else. Matt describes it in a column about the fight between Robinhood and AMC over a tokenized version of AMC stock. In the standard US system, most shares are “owned” on the company’s books by one entity, Cede & Co., the nominee of the Depository Trust Company. Your broker keeps track of you, DTC keeps track of your broker, and “nobody tells the company anything.” As far as the company is concerned, Cede & Co. owned the stock before you sold it and Cede & Co. owns it afterwards.\n\nThis is called holding stock in “street name,” and it is so normal that most investors have never heard the phrase. But it matters, because tokenization is not a move from paper to digital. The shares are already electronic. It is a move from one set of electronic ledgers to another, and the whole debate is about whether that is an improvement."
+   },
+   {
+    "heading": "What the clearinghouse does, and why it needs sleep",
+    "quote": "there is a pretty robust backup system called “clearing.” As soon as we agree on a trade, it gets submitted to a clearinghouse, the Depository Trust & Clearing Corp.",
+    "quote_title": "Strategy Sells Perpetual Strife",
+    "quote_date": "2025-03-18",
+    "quote_url": "https://newsletterhunt.com/emails/174135",
+    "commentary": "When you buy a stock, you do not get it immediately, and the seller does not get paid immediately. The trade settles on the next business day. In between, someone has to make sure the buyer’s money and the seller’s stock will really show up, and that someone is DTCC, the parent of DTC. It steps into the middle of every trade: you owe it the money, it owes the seller, the seller owes it the stock, it owes you.\n\nMatt’s point in this column is about what happens when markets keep running while DTCC is closed. If two parties agree on a trade at midnight and DTCC is not open, then “Between midnight and when DTCC opens, there is a creepy residual credit exposure.” The New York Stock Exchange used that argument in a blog post to say exchanges should not match trades when central clearing is not available. This is the real bottleneck for 24-hour stock trading, and it is the main reason why tokenization keeps coming up: a ledger that never closes does not have a clearing gap."
+   },
+   {
+    "heading": "A token is one of four things",
+    "quote": "It could be, effectively, an SPV: I buy 1,000 AMC shares, I put them in a pot, and I issue exactly 1,000 tokens against that pot.",
+    "quote_title": "Robinhood Tokenized AMC",
+    "quote_date": "2026-09-08",
+    "quote_url": "https://newsletterhunt.com/emails/492898",
+    "commentary": "Matt’s most useful contribution to the tokenization debate is a short taxonomy. A “tokenized stock” could be, conceptually, one of four things. It could be real stock, issued by the company on a blockchain ledger. It could be a share in a pot, a special purpose vehicle that holds the real shares and issues tokens against them. It could be a swap, meaning a promise from whoever issued the token to pay you what the stock returns, without necessarily holding any stock. Or it could be, effectively, nothing: a crypto token that has the company’s name on it and no claim on anything.\n\nRobinhood, he says, is taking more or less the pot approach: it says every stock token is “backed 1:1 by the corresponding underlying equity,” held by a US custody partner. The CEO of AMC, whose name was on one of those tokens without his consent, called it “contemptible” and “outrageous.” The lesson for an ordinary investor is that the word “token” tells you nothing. The question is always: what exactly do I own, and who owes it to me?"
+   },
+   {
+    "heading": "Why Wall Street wants this: the blockchain doesn’t need lunch",
+    "quote": "I suppose the appeal of putting stocks on the blockchain is that eventually it will allow for instantaneous settlement, cut out all the end of day reconciliation processes, and allow, you know, 23/5 or 24/5 or even 24/7 trading. The blockchain doesn’t need lunch.",
+    "quote_title": "LSE Will Trade 22.83 Hours a Day",
+    "quote_date": "2026-07-21",
+    "quote_url": "https://newsletterhunt.com/emails/420890",
+    "commentary": "The honest case for tokenization is plumbing. Today’s system settles a day later, uses several layers of record-keeping, and needs a pause at the end of each day to reconcile everything. If the ledger itself were a blockchain, settlement could be instant, the reconciliation would be built in, and the market could run around the clock.\n\nThat is why tokenization shows up alongside the push for longer trading hours. In the same July 2026 column, Matt discusses the London Stock Exchange’s plan for a new 24/5 venue. In March 2026 one of the headlines he listed was “Nasdaq Partners With Kraken in Plan for 24/7 Tokenized Stock Trading,” and in 2025 Robinhood launched stock tokens for customers outside the US, tradable 24 hours a day, five days a week. For an investor, the practical meaning is simple: the new ledger is mostly a back-office improvement, and its main visible effect is that you can trade at hours when you were not able to before."
+   },
+   {
+    "heading": "The real prize: private stock for everybody",
+    "quote": "The real prize is that if you utter the magic word “tokenized,” that could let you sell private stock to the general public.",
+    "quote_title": "The Stocks Will Be Tokenized",
+    "quote_date": "2025-07-02",
+    "quote_url": "https://newsletterhunt.com/emails/193057",
+    "commentary": "This is the part that Matt thinks is actually important, and it is not about boomers or 24-hour trading at all. Big private companies such as SpaceX and OpenAI raise billions without selling to the public, so ordinary investors cannot buy them. A “token” of private stock might get around the disclosure rules that normally come with selling stock to the public. As Matt puts it, “It means that the US securities laws that were put in place in the 1930s, that require companies to make public disclosures about their businesses to raise money from the general public, will no longer apply.”\n\nHe is careful to say this was not yet legal in the US, and in May 2026 he noted that the fashionable word had already moved on: “tokenization” sounded good and modern in 2025, and by 2026 prediction markets were the new cool term for the same idea, including Polymarket contracts on the valuations of OpenAI, Anthropic and SpaceX. His summary of the trade: you get to trade more stocks, but you get less information about them. If you are choosing between a regulated ETF and a token on a company that has never filed a financial statement, that is worth remembering."
+   },
+   {
+    "heading": "NYSE versus Nasdaq: it is coming",
+    "quote": "This is all still in a fairly experimental stage, and in particular, for now, (1) US platforms can only really tokenize a company’s stock with the company’s permission and (2) many companies have said no. But in the longer run it all feels inevitable.",
+    "quote_title": "The Muni Bond Rates Were Too High",
+    "quote_date": "2026-12-02",
+    "quote_url": "https://newsletterhunt.com/emails/570908",
+    "commentary": "The latest chapter, from early December 2026, is a rivalry between the two main US exchanges. The Wall Street Journal reported that the NYSE and Nasdaq were competing over tokenized stocks. Andrew Cuomo, co-chair of OKXICE, a tokenization venture between NYSE parent Intercontinental Exchange and the crypto platform OKX, said the question is who is “going to be the first to what you call the tokenized 24/7 market,” and added: “Because it is coming.”\n\nMatt’s argument for why it is inevitable is practical. People want to trade at night. Overnight trading needs short selling for a liquid market, short selling needs borrowing stock, and borrowing stock is a manual phone-based process that does not work at 3 a.m. The SEC had basically said that for the next year you can short at night and borrow the stock in the morning. The long-term fix is either tokenized stock with automated token lending, or perpetual futures with no stock at all. He thinks people want to own actual stock, with “voting and governance rights and an invitation to the shareholder meeting. And they want to trade at 3 a.m. So they want tokenized stocks.”"
+   },
+   {
+    "heading": "Boomer candy: the wrapper you already know",
+    "quote": "They like being in the stock market but want the protection that helps you sleep at night.",
+    "quote_title": "Boomer Candy Business Is Booming",
+    "quote_date": "2024-06-24",
+    "quote_url": "https://newsletterhunt.com/emails/65994",
+    "commentary": "The phrase “boomer candy” comes from Bloomberg Intelligence ETF analyst Eric Balchunas, quoted by Matt in 2024. He was describing buffer funds and similar products, which use derivatives to limit downside, and the industry’s appetite for designing more of them. When Matt’s Aug 2026 column listed a headline that Goldman Sachs was “Goldman Sachs Is Doubling Down on Investor Hunger for ‘Boomer Candy.’” it was the same market.\n\nThe connection to tokenization is that ETFs were themselves a wrapper around stocks that solved a real problem: they let ordinary people hold a diversified basket with one ticker. Tokenization is another wrapper, and the question to ask of any wrapper is what the product is made of and what happens if something goes wrong. Matt’s four-way taxonomy of tokens, above, shows how different the answers can be: real stock, a pot of stock, a promise, or nothing."
+   },
+   {
+    "heading": "Tokenized real estate and the REIT you already own",
+    "quote": "In fact, for decades, it has been possible to issue shares of a commercial building. It’s traditionally called a “REIT,” a real estate investment trust; most REITs have lots of buildings, but a single-building REIT is possible.",
+    "quote_title": "Financial Predictionization",
+    "quote_date": "2026-11-05",
+    "quote_url": "https://newsletterhunt.com/emails/544640",
+    "commentary": "Matt’s favorite test case for tokenization is real estate, and the test is useful for anyone who owns a REIT in a retirement account. During the crypto boom, people argued that tokens would let ordinary people own a slice of a commercial building. Matt’s reaction was that this was already possible, and he identified three things crypto actually brought: better technology, avoiding securities registration, and, most interestingly, gambling. People wanted to speculate on tokens, and perhaps that appetite could finance buildings.\n\nThe November 2026 column then makes the same move for prediction markets, which he calls “predictionization.” Whatever the product, the template is the same: a familiar asset, a new wrapper, and an appeal to technology, legality and gambling. For an investor who already owns the familiar asset the right way, the new wrapper needs to offer something concrete, and being on a blockchain is not, by itself, enough."
+   }
+  ],
+  "conclusion": "Read in order, Matt’s tokenization columns do not argue that the technology is bad. They argue that the technology is a ledger, and that a ledger is only as good as what it records. The existing system is a tower of intermediaries that mostly works, with real gaps at the edges, such as the hours when DTCC is closed and the manual stock-lending process. A blockchain-based system could close some of those gaps, and that is why the exchanges are now racing to build it.\n\nBut the same columns say the other half of the story: the biggest commercial reason to tokenize is to sell things to the public without the disclosure that comes with stock, and the word “token” on its own tells you nothing about what you own. As of December 2026, Matt describes the whole thing as still experimental: US platforms can only tokenize a company’s stock with its permission, and many companies have said no. So if someone offers you a token today, three questions fall out of his taxonomy. Is it the real stock, a pot of real stock, or just a promise? Who owes it to me? And what disclosure do I get that I would have received with the ordinary version?",
+  "key_insight": "Tokenization is a new ledger, not a new asset: the questions that mattered before still matter, namely what you actually own, who owes it to you, and what disclosure you get."
+ },
+ {
+  "slug": "markets-23-5-prediction-markets-24-7",
+  "theme": "Regulation / SEC",
+  "title": "Markets Are 23/5 Now. So What? Hyperliquid and Prediction Markets Never Close",
+  "subtitle": "News time, trading time, and the last thing keeping stocks human: the weekend",
+  "publish_date": "2026-12-12",
+  "article_count": 219,
+  "intro": "On Sunday 6 December 2026, the New York Stock Exchange and Nasdaq began letting investors trade US stocks 23 hours a day, five days a week. Traders call it “23/5.” The only gaps are one hour each night for maintenance and the weekend, and Matt Levine’s column on the change suggests that neither will last. Meanwhile, a few corners of finance have never closed at all: perpetual futures on Hyperliquid, and the prediction markets Polymarket and Kalshi, which run 24/7 as a matter of course.\n\nSo what? Matt’s answer, spread across half a dozen recent columns, is that the old stock market wasn’t only a place to trade. It was also a way to organize time. The hours when it was closed were when everyone digested news, and the hours when it was open were for trading. Take away the schedule, and the difference between news and trading disappears. The always-on markets also work differently from the old ones: shorting is easier, and some of them sit offshore, outside the US rulebook.\n\nThis post walks through what the archive says about all of it: the 23/5 launch, the “Fun Stock Market,” why you cannot short at night, what Hyperliquid’s round-the-clock perpetuals turned out to be good at, and what the prediction markets look like when you look at who is actually betting.",
+  "sections": [
+   {
+    "heading": "News time and trading time",
+    "quote": "Traditionally, the US stock market divided time into two categories: News time, and Trading time.",
+    "quote_title": "The Stock Market Is Open Late Now",
+    "quote_date": "2026-12-07",
+    "quote_url": "https://newsletterhunt.com/emails/576089",
+    "commentary": "Matt’s column on the 23/5 launch starts from a model of what the old market hours were for. The market was open 32.5 hours a week and closed for 135.5. The closed hours were “news time”: companies announced earnings at 7 a.m. or 4:15 p.m., or negotiated mergers over the weekend, and investors had hours to read and think before they could trade. The open hours were “trading time”: investors watched the tape and reacted to each other.\n\nHe thinks the schematic model explains a famous quirk, the “overnight anomaly.” Nobody agrees with him on this, he says, but he finds it intuitive: if stocks grow because of fundamental news, and fundamental news is digested overnight, then of course the returns arrive overnight. In that model the logical endpoint is a market open for 15 or 30 minutes a day, so everyone can spend most of their time thinking about fundamentals. As he notes, the market is evolving in the opposite direction."
+   },
+   {
+    "heading": "23/5 is here, and the weekend is next",
+    "quote": "The hourlong pause is “for maintenance and for processing corporate actions such as stock splits and dividends,” but one imagines that it — and the weekend — will eventually go away and stocks will trade more or less all of the time.",
+    "quote_title": "The Stock Market Is Open Late Now",
+    "quote_date": "2026-12-07",
+    "quote_url": "https://newsletterhunt.com/emails/576089",
+    "commentary": "The new rules, as Matt describes them, mean US stocks trade 23 hours a day, from 9 p.m. to 8 p.m. New York time, five days a week, from 9 p.m. Sunday through 8 p.m. Friday. The previous after-hours regime had paused trading between 8 p.m. and 4 a.m. The reporting Matt quotes says the biggest effects were expected in Asia, where the start of the trading day overlaps with Wall Street’s extended session.\n\nThe next number is not hard to guess. A week earlier, in his 1 December list of headlines, Matt included “Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs” and “Japan Exchange Group Weighing Extension of Stock Trading Hours.” In July 2026, the London Stock Exchange announced plans for “LSE 24,” a new 24/5 venue. Matt’s own phrase for the logic is that the old human rhythm of the trading day no longer fits a world where “Your computer does not need a lunch break.” In October 2025 he made a more skeptical point: late-night trading “does give US retail investors more time to trade while drunk, but as 24 Exchange says, it is probably mostly about Asian investor demand.”"
+   },
+   {
+    "heading": "The Nice Stock Market and the Fun Stock Market",
+    "quote": "The Nice Stock Market is open 3:30 p.m. to 4 p.m., all official prices are set there, all mutual funds are benchmarked to its close, etc. The Fun Stock Market is open 24/7 and institutional investors are actively discouraged from trading there, but if you want to, good luck, have fun.",
+    "quote_title": "Canna SPAC Has Phantom Stock",
+    "quote_date": "2024-07-01",
+    "quote_url": "https://newsletterhunt.com/emails/69389",
+    "commentary": "Matt has been floating a version of this idea for a while. In 2024, he proposed a synthesis: one short, deep, liquid session for professionals, and a long strange session for everyone else. In his December 2026 column he quotes himself saying that “The rest of the time the market is weird, volatile and retail-driven,” and that if you are making markets for retail at 3 a.m. you can charge a pretty wide spread, because they are there for a good time rather than for tight execution.\n\nHe amends it for the new world: add that there is “a higher risk that they’ll pick you off because they learned some news you don’t know yet.” He gives an earlier example: a meme-stock ETF that traded very close to its net asset value during regular hours and very far from it in the after-hours session, because the market makers went home. That, in miniature, is the pattern he expects to persist: “liquid sensible markets from 9:30 a.m. to 4 p.m., some nonsense after hours.”"
+   },
+   {
+    "heading": "You can naked short at night",
+    "quote": "The US stock market is moving toward 24ish/7ish trading faster than the stock borrow market is.",
+    "quote_title": "You Can Naked Short at Night",
+    "quote_date": "2026-11-30",
+    "quote_url": "https://newsletterhunt.com/emails/568599",
+    "commentary": "The 30 November column explains why 24-hour stock trading runs into a problem that crypto does not have. If you want to short a stock, you must first borrow it, and borrowing stock is a slow, telephone-heavy business that does not work at 3 a.m. Robinhood’s 24-hour market, Matt notes, comes with a rule that you cannot open short positions overnight. The SEC’s temporary answer, he reports on 2 December, is that for the next year you can short at night and wait until morning to borrow the stock.\n\nCompare that to perpetual futures, where you simply press a “short” button on Kalshi, Hyperliquid or elsewhere, with no borrowing and no phone calls. Matt’s prediction: “It seems likely that in, like, five years, the stock market will work more like the perps market,” open 24ish hours a day, 7ish days a week, with automated stock lending. His summary on 2 December is that if you were redesigning the stock market from scratch, “it would — I am sorry to say this — look more like crypto.”"
+   },
+   {
+    "heading": "What Hyperliquid taught everyone about prices that never close",
+    "quote": "But a really important thing we have learned about finance in the last few years is that prediction markets are pretty accurate.",
+    "quote_title": "How Much Should Anthropic Pop?",
+    "quote_date": "2026-11-03",
+    "quote_url": "https://newsletterhunt.com/emails/543056",
+    "commentary": "Hyperliquid first appears in the archive in July 2025, as the blockchain behind a treasury company, and it has turned up in 14 issues in all. Its big moment came with pre-IPO perpetual futures: contracts on companies like SpaceX and Cerebras that were not yet public. In June 2026 Matt quoted CNBC saying the SpaceX contract traded around $162 against a fixed IPO price of $135, and a TD Securities note saying the day-before-IPO prices were “largely where the stock traded Friday.” Cerebras priced at $185 and opened around $350, and the Hyperliquid contract had already moved sharply higher the night before.\n\nOn 3 November he asks the next question: if the track record continues, Hyperliquid’s price for OpenAI on the afternoon of an IPO would predict the opening price about as well as Tesla’s Nasdaq close predicts its open the next day. Footnote: “Hyperliquid trades 24/7 and there’s no such thing” as a closing price. But the same market has a darker file. In October 2025, during a crypto selloff, Hyperliquid had the most liquidated trades of any exchange, about $10 billion according to CoinGlass, and two accounts on it made $160 million betting against bitcoin and ether minutes before the news broke. In September 2026, prosecutors charged two Robinhood engineers with allegedly using confidential information about token listings to trade Hyperliquid perpetuals."
+   },
+   {
+    "heading": "Prediction markets: truth machines or arcades?",
+    "quote": "No, for many customers, these markets look more like a casino crossed with an arcade, open 24/7 and capable of serving up a never-ending buffet of nearly impossible bets that maximize the dopamine rush even as they minimize the financial returns.",
+    "quote_title": "Pre-IPO Perpetual Futures Swap ETF",
+    "quote_date": "2026-10-08",
+    "quote_url": "https://newsletterhunt.com/emails/522398",
+    "commentary": "The words are from Bloomberg’s Carolyn Silverman and Denitsa Tsekova, whose analysis Matt reproduces in his 8 October column. Since the start of 2025, they found, around half of all trading volume on Kalshi has involved one side chasing potential returns of at least 1,000%, and the share has climbed above 65% as bettors pile into sports parlays. On Polymarket International, trades on unlikely outcomes accounted for 52% of volume over 21 months.\n\nThe 24/7 point is this: a market that never closes is always available to the people who like the thrill, and also to the people who profit from it. The same Bloomberg piece says sophisticated firms take the other side of the longshots and earn steady, modest profits. Matt’s counterpoint, from his November column, is that the markets are nonetheless useful: Kalshi publishes research showing its prices are well calibrated, and Susquehanna’s prediction-market trader says the odds are well calibrated even when volumes are not enormous. In August 2026 he also described a $500,000 Kalshi contract that hedged a California goat-herding business, priced by Susquehanna, as a real hedging job, though he stressed it was a bilateral trade that Kalshi listed for the occasion. Both can be true: the typical bet is entertainment, and the price can still be good."
+   },
+   {
+    "heading": "So what? The stock market is turning into crypto",
+    "quote": "I wrote on Monday that if you were “redesigning the stock market from scratch, it would — I am sorry to say this — look more like crypto.” I’m still sorry, but it’s still true.",
+    "quote_title": "The Muni Bond Rates Were Too High",
+    "quote_date": "2026-12-02",
+    "quote_url": "https://newsletterhunt.com/emails/570908",
+    "commentary": "The simplest answer to “so what” is that stocks are being rebuilt in the image of the markets that never closed. Matt’s column on tokenized stocks says people want to trade at all hours, in part for a real financial reason (news happens at night) and in part “because everything else that you can do by computer you can do 24/7, so it’s a little weird that the stock market’s computers work only during business hours.” That means tokenized stock, automated stock lending, perpetual futures, or some combination, plus the clearing, short-selling and disclosure rules that fit around them.\n\nFor retail investors the practical consequence is mixed. You can trade from 9 p.m. on a Sunday, but you may also be the person whose order a market maker is happy to fill at a wide spread. And the old line between “time to think” and “time to trade” is gone. In Matt’s words from 7 December: “The news is continuous, the trading is continuous, and if you get the news 10 milliseconds before everyone else, even at midnight, you have an advantage.”"
+   }
+  ],
+  "conclusion": "Matt’s columns on this subject make one argument from several directions. The old US stock market ran on a schedule, and the schedule did real work: it separated news from trading, concentrated liquidity into a short window, and gave the slow parts of the system, the stock lenders and the clearinghouses, time to catch up. The new markets, from Hyperliquid’s perpetuals to Kalshi’s event contracts to the 23/5 US exchanges, remove the schedule and have to rebuild its functions in other ways.\n\nThat can go well. In a small sample, the pre-IPO perpetuals did predict opening prices, and Kalshi’s research says its prices are well calibrated. The SEC’s temporary rule on overnight shorting is a stopgap Matt dismisses with “Fine! Whatever!” It can also go badly: leveraged liquidations, insider trading on venues with thinner rules, retail bettors chasing 1,000% returns. And Matt admits, in a footnote on 3 November, that he is an old man who almost typed “closing price.”\n\nThe next number after 23/5 is easy to guess, and the weekend is the thing to watch. In the meantime, the useful habit is to ask of any market that never closes: who is on the other side at 3 a.m., and what do they know that I don’t?",
+  "key_insight": "A market that never closes does not just trade more hours, it erases the line between news and trading, and the people who benefit are the ones who are awake, fast, and on the other side of your order."
  }
 ]
