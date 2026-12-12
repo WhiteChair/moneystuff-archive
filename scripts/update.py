@@ -134,7 +134,7 @@ def fetch_article(aid):
         if 'money stuff' not in raw_title.lower() and 'money stuff' not in text[:200].lower(): return 'skip'
         words = text.split()
         return {'id': str(aid), 't': title, 'd': date, 'u': url, 'w': len(words),
-                'p': ' '.join(words[:300]),
+                'p': ft.preview_text(text),
                 '_full': {'id': str(aid), 's': sections, 'w': len(words)}}
     except: return None
 
@@ -251,50 +251,6 @@ RULES = {
     "Corporate Governance":   [r'\bboard of director',r'\bceo pay\b',r'\bexecutive compensation\b',r'\bgovernance\b',r'\besg\b'],
     "Options / Derivatives":  [r'\bcall option\b',r'\bput option\b',r'\bout.of.the.money\b',r'\bderivativ',r'\bswap\b',r'\bfutures\b',r'\bwarrant\b'],
 }
-BAD = [r'^Programming note',r'^Bloomberg Opinion',r'^window\.onload',r'^Matt Levine',r"^Don't feel bad",r'^View in browser']
-GOOD_SIGNALS = [r'\bi (always|often|sometimes) say\b',r'\bthe (point|lesson|key) (is|here)\b',r'\bhere.s (how|why)\b',r'\bthink about\b',r'\bthe basic\b',r'\bif you\b',r'\bone way to\b']
-
-def clip_sentence(text, max_len=220):
-    """Trim to max_len without cutting mid-word; prefer a sentence end."""
-    text = (text or '').strip()
-    if len(text) <= max_len:
-        return text
-    window = text[:max_len]
-    best = -1
-    for end in ('. ', '! ', '? ', '."', ".'", '.”', ".’"):
-        i = window.rfind(end)
-        if i >= 50:
-            best = max(best, i + 1)
-    if best > 0:
-        return window[:best].strip()
-    # No sentence end in range — cut on last space so we never mid-word
-    i = window.rfind(' ')
-    if i >= 40:
-        return window[:i].rstrip(' ,;:') + '…'
-    return window.rstrip() + '…'
-
-def extract_passage(preview, title=''):
-    """Pick a key sentence from the preview; return (lesson, summary)."""
-    clean = re.sub(
-        r'Money Stuff\s*|View in browser\s*-->?\s*|View in browser\s*Bloomberg\s*|Bloomberg Opinion.*?Levine\s*',
-        '', preview or '', flags=re.I)
-    clean = re.sub(r'\s+', ' ', clean).strip()
-    sents = re.split(r'(?<=[.!?])\s+', clean)
-    scored = []
-    for s in sents:
-        s = s.strip()
-        if len(s) < 50 or any(re.match(p, s) for p in BAD):
-            continue
-        sc = sum(3 if re.search(p, s, re.I) else 0 for p in GOOD_SIGNALS) + min(len(s) // 30, 5)
-        scored.append((sc, s))
-    scored.sort(key=lambda x: -x[0])
-    if scored:
-        lesson = clip_sentence(scored[0][1], 220)
-        summary = clip_sentence(' '.join(s for _, s in scored[:2]), 320)
-        return lesson, summary
-    fallback = f"Matt's take on {(title or '')[:60].lower()}."
-    return fallback, ''
-
 def public_url(a):
     """Drop private Gmail deep-links; prefer NewsletterHunt when possible."""
     u = a.get('u') or ''
@@ -313,7 +269,7 @@ def classify_one(a):
             if re.search(pat, text, re.I): scores[theme] += 1
     ranked = sorted(scores.items(), key=lambda x: -x[1])
     themes = [t for t, s in ranked[:3] if s > 0] or ['Securities Fraud']
-    lesson, summary = extract_passage(a.get('p', ''), a.get('t', ''))
+    lesson, summary = ft.extract_passage(a.get('p', ''), a.get('t', ''))
     return {'themes': themes[:3], 'lesson': lesson, 'summary': summary}
 
 RECLASSIFY = '--reclassify' in sys.argv
@@ -526,15 +482,22 @@ print("Dead companies: " + ', '.join(f"{b['name']}:{b['mention_count']}" for b i
 
 # ── Build enriched articles ───────────────────────────────────────────────────
 # Re-extract lessons from the preview on every run so mid-word cuts from the old
-# hard [:180] heal without a full --reclassify of themes.
+# hard [:180] heal without a full --reclassify of themes. Format characters are
+# stripped first; a preview that is mostly zero-width padding is rebuilt from
+# the full issue so the passage is real text again.
 enriched = []
 for a in articles:
     c = classified.get(a['id'], {})
-    lesson, summary = extract_passage(a.get('p', ''), a.get('t', ''))
+    preview = a.get('p') or ''
+    if ft.cf_count(preview):
+        rec = FULLTEXT.get(str(a['id']))
+        preview = ft.heal_preview(preview, ft.full_text(rec) if rec else '')
+        a['p'] = preview
+    lesson, summary = ft.extract_passage(preview, a.get('t', ''))
     # Keep theme tags from classified; only refresh the passage text
     if not lesson and c.get('lesson'):
-        lesson = clip_sentence(c.get('lesson', ''), 220)
-        summary = clip_sentence(c.get('summary', ''), 320)
+        lesson = ft.clip_sentence(c.get('lesson', ''), 220)
+        summary = ft.clip_sentence(c.get('summary', ''), 320)
     # Persist healed passages back into classified so the next run stays clean
     if a['id'] in classified:
         classified[a['id']]['lesson'] = lesson

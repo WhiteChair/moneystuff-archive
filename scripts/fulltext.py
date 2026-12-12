@@ -25,6 +25,7 @@ Usage:
     python3 scripts/fulltext.py --shard         # rebuild public/ + src/ from scripts/
 """
 
+import unicodedata
 import urllib.request, re, json, os, sys, time
 from html import unescape
 from concurrent.futures import ThreadPoolExecutor
@@ -57,6 +58,118 @@ BOILERPLATE = [
 ]
 HEADER_TAG_RE = re.compile(r'<h([23])[^>]*>(.*?)</h\1>', re.DOTALL | re.IGNORECASE)
 
+# Signals copied from the historical excerpt scorer. Do not retune them:
+# the daily job re-extracts every lesson from its preview, so a scoring
+# change would rewrite passages that are already fine.
+BAD_PASSAGE = [
+    r'^Programming note', r'^Bloomberg Opinion', r'^window\.onload',
+    r'^Matt Levine', r"^Don't feel bad", r'^View in browser',
+]
+GOOD_PASSAGE = [
+    r'\bi (always|often|sometimes) say\b', r'\bthe (point|lesson|key) (is|here)\b',
+    r'\bhere.s (how|why)\b', r'\bthink about\b', r'\bthe basic\b',
+    r'\bif you\b', r'\bone way to\b',
+]
+
+
+def strip_invisible(text):
+    """Remove Unicode format characters (category Cf).
+
+    Bloomberg's email template pads the preheader with U+200C ZERO WIDTH
+    NON-JOINER, sometimes mixed with U+200B, U+2060, U+FEFF and U+00AD.
+    Those code points are not whitespace, so ``str.split`` counts each one
+    as a word. The 300-word preview then fills up with invisible tokens and
+    the excerpt scorer saves that run as the key passage.
+    """
+    if not text:
+        return ''
+    return ''.join(ch for ch in text if unicodedata.category(ch) != 'Cf')
+
+
+def cf_count(text):
+    if not text:
+        return 0
+    return sum(unicodedata.category(ch) == 'Cf' for ch in text)
+
+
+def preview_text(text, limit=300):
+    """First `limit` real words, with format characters already removed."""
+    return ' '.join(strip_invisible(text or '').split()[:limit])
+
+
+def heal_preview(preview, full=''):
+    """Repair a stored preview that invisible characters have crowded out.
+
+    A few stray format characters are deleted in place. A long run of them
+    consumed the 300-word budget, so the opening is rebuilt from the full
+    issue, which was saved intact.
+    """
+    preview = preview or ''
+    n = cf_count(preview)
+    if n == 0:
+        return preview
+    if n >= 10 and full:
+        return preview_text(full)
+    return preview_text(preview)
+
+
+def clip_sentence(text, max_len=220):
+    """Trim to max_len without cutting mid-word; prefer a sentence end."""
+    text = strip_invisible(text or '').strip()
+    if len(text) <= max_len:
+        return text
+    window = text[:max_len]
+    best = -1
+    for end in ('. ', '! ', '? ', '."', ".'", '.”', ".’"):
+        i = window.rfind(end)
+        if i >= 50:
+            best = max(best, i + 1)
+    if best > 0:
+        return window[:best].strip()
+    # No sentence end in range — cut on last space so we never mid-word
+    i = window.rfind(' ')
+    if i >= 40:
+        return window[:i].rstrip(' ,;:') + '…'
+    return window.rstrip() + '…'
+
+
+def _restore_masthead_object(text):
+    """Undo one masthead deletion that leaves a sentence ungrammatical.
+
+    The excerpt scrub removes every "Money Stuff", including when the column's
+    name is the object of the sentence ("the role of Money Stuff in a
+    post-AGI world"). "Episode of the podcast" is left as the archive already
+    stores it.
+    """
+    return text.replace('the role of in ', 'the role of Money Stuff in ')
+
+
+def extract_passage(preview, title=''):
+    """Pick a key sentence from the preview; return (lesson, summary)."""
+    preview = strip_invisible(preview or '')
+    clean = re.sub(
+        r'Money Stuff\s*|View in browser\s*-->?\s*|View in browser\s*Bloomberg\s*|Bloomberg Opinion.*?Levine\s*',
+        '', preview, flags=re.I)
+    clean = _restore_masthead_object(clean)
+    clean = re.sub(r'\s+', ' ', clean).strip()
+    sents = re.split(r'(?<=[.!?])\s+', clean)
+    scored = []
+    for s in sents:
+        s = s.strip()
+        # Format characters are gone, but reject a sentence that is still
+        # only whitespace so an invisible run can never win on length.
+        if len(s) < 50 or len(re.sub(r'\s+', '', s)) < 20 or any(re.match(p, s) for p in BAD_PASSAGE):
+            continue
+        sc = sum(3 if re.search(p, s, re.I) else 0 for p in GOOD_PASSAGE) + min(len(s) // 30, 5)
+        scored.append((sc, s))
+    scored.sort(key=lambda x: -x[0])
+    if scored:
+        lesson = clip_sentence(scored[0][1], 220)
+        summary = clip_sentence(' '.join(s for _, s in scored[:2]), 320)
+        return lesson, summary
+    fallback = f"Matt's take on {(title or '')[:60].lower()}."
+    return fallback, ''
+
 
 def strip_tags(html):
     html = re.sub(r'<script[^>]*>.*?</script>', ' ', html, flags=re.DOTALL | re.I)
@@ -64,6 +177,7 @@ def strip_tags(html):
     html = re.sub(r'<!--.*?-->', ' ', html, flags=re.DOTALL)
     text = re.sub(r'<[^>]+>', ' ', html)
     text = unescape(text).replace('\xa0', ' ')
+    text = strip_invisible(text)
     # Leftover inline CSS rules that were never inside a <style> block.
     text = re.sub(r'[.#a-zA-Z][-\w. >:\[\]()]*\{[^{}]{0,400}\}', ' ', text)
     # Collapse whitespace BEFORE boilerplate matching: the source HTML wraps
@@ -121,7 +235,8 @@ def split_sections(body_html):
     marks = []
     for m in HEADER_TAG_RE.finditer(body_html):
         h = re.sub(r'<[^>]+>', '', m.group(2))
-        h = re.sub(r'\s+', ' ', unescape(h)).strip()
+        h = strip_invisible(unescape(h))
+        h = re.sub(r'\s+', ' ', h).strip()
         # Skip the masthead and any junk headers.
         if h and 2 < len(h) < 90 and h.lower() not in ('money stuff', 'bloomberg'):
             marks.append((m.start(), m.end(), h))
