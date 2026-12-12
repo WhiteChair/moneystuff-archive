@@ -2,7 +2,7 @@
   {
     "theme": "OpenAI / AI",
     "recent_90": 23,
-    "recent_30": 8,
+    "recent_30": 7,
     "total": 184,
     "heat_ratio": 4.08,
     "articles": [
@@ -38,7 +38,7 @@
     "recent_90": 14,
     "recent_30": 0,
     "total": 151,
-    "heat_ratio": 3.02,
+    "heat_ratio": 3.03,
     "articles": [
       {
         "d": "2026-11-04",
@@ -104,9 +104,9 @@
   {
     "theme": "Musk / Tesla / SpaceX",
     "recent_90": 21,
-    "recent_30": 10,
+    "recent_30": 9,
     "total": 521,
-    "heat_ratio": 1.31,
+    "heat_ratio": 1.32,
     "articles": [
       {
         "d": "2026-12-09",
@@ -136,36 +136,36 @@
     ]
   },
   {
-    "theme": "Crypto / Blockchain",
-    "recent_90": 20,
+    "theme": "Securities Fraud",
+    "recent_90": 18,
     "recent_30": 7,
-    "total": 573,
-    "heat_ratio": 1.14,
+    "total": 519,
+    "heat_ratio": 1.13,
     "articles": [
       {
-        "d": "2026-12-10",
-        "t": "You Can Text About Work Now",
-        "u": "https://newsletterhunt.com/emails/579391"
+        "d": "2026-12-11",
+        "t": "The Podcast: Lunch With Levine",
+        "u": "https://newsletterhunt.com/emails/580303"
       },
       {
-        "d": "2026-12-03",
-        "t": "You Don\u2019t Have to Vote Your Stock",
-        "u": "https://newsletterhunt.com/emails/572096"
+        "d": "2026-12-09",
+        "t": "What If the Stocks Are Fake?",
+        "u": "https://newsletterhunt.com/emails/578235"
       },
       {
-        "d": "2026-12-02",
-        "t": "The Muni Bond Rates Were Too High",
-        "u": "https://newsletterhunt.com/emails/570908"
+        "d": "2026-12-08",
+        "t": "Gatekeeping the Pump-and-Dumps",
+        "u": "https://newsletterhunt.com/emails/576914"
       },
       {
-        "d": "2026-12-01",
-        "t": "All the Bonds Are for AI",
-        "u": "https://newsletterhunt.com/emails/569786"
+        "d": "2026-12-07",
+        "t": "The Stock Market Is Open Late Now",
+        "u": "https://newsletterhunt.com/emails/576089"
       },
       {
-        "d": "2026-11-30",
-        "t": "You Can Naked Short at Night",
-        "u": "https://newsletterhunt.com/emails/568599"
+        "d": "2026-12-04",
+        "t": "Alpha Never Sleeps",
+        "u": "https://newsletterhunt.com/emails/573219"
       }
     ]
   },
@@ -174,7 +174,7 @@
     "recent_90": 8,
     "recent_30": 4,
     "total": 232,
-    "heat_ratio": 1.12,
+    "heat_ratio": 1.13,
     "articles": [
       {
         "d": "2026-12-08",
@@ -238,36 +238,36 @@
     ]
   },
   {
-    "theme": "Securities Fraud",
-    "recent_90": 17,
+    "theme": "Crypto / Blockchain",
+    "recent_90": 19,
     "recent_30": 7,
-    "total": 518,
-    "heat_ratio": 1.07,
+    "total": 573,
+    "heat_ratio": 1.08,
     "articles": [
       {
-        "d": "2026-12-09",
-        "t": "What If the Stocks Are Fake?",
-        "u": "https://newsletterhunt.com/emails/578235"
+        "d": "2026-12-10",
+        "t": "You Can Text About Work Now",
+        "u": "https://newsletterhunt.com/emails/579391"
       },
       {
-        "d": "2026-12-08",
-        "t": "Gatekeeping the Pump-and-Dumps",
-        "u": "https://newsletterhunt.com/emails/576914"
+        "d": "2026-12-03",
+        "t": "You Don\u2019t Have to Vote Your Stock",
+        "u": "https://newsletterhunt.com/emails/572096"
       },
       {
-        "d": "2026-12-07",
-        "t": "The Stock Market Is Open Late Now",
-        "u": "https://newsletterhunt.com/emails/576089"
+        "d": "2026-12-02",
+        "t": "The Muni Bond Rates Were Too High",
+        "u": "https://newsletterhunt.com/emails/570908"
       },
       {
-        "d": "2026-12-04",
-        "t": "Alpha Never Sleeps",
-        "u": "https://newsletterhunt.com/emails/573219"
+        "d": "2026-12-01",
+        "t": "All the Bonds Are for AI",
+        "u": "https://newsletterhunt.com/emails/569786"
       },
       {
-        "d": "2026-11-23",
-        "t": "Jensen\u2019s Candor Is Satisfactory Now",
-        "u": "https://newsletterhunt.com/emails/561504"
+        "d": "2026-11-30",
+        "t": "You Can Naked Short at Night",
+        "u": "https://newsletterhunt.com/emails/568599"
       }
     ]
   },
@@ -344,7 +344,7 @@
     "recent_90": 7,
     "recent_30": 0,
     "total": 261,
-    "heat_ratio": 0.87,
+    "heat_ratio": 0.88,
     "articles": [
       {
         "d": "2026-10-20",
@@ -412,7 +412,7 @@
     "recent_90": 1,
     "recent_30": 0,
     "total": 45,
-    "heat_ratio": 0.72,
+    "heat_ratio": 0.73,
     "articles": [
       {
         "d": "2026-09-29",
