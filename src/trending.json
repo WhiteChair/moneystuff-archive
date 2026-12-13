@@ -2,7 +2,7 @@
   {
     "theme": "OpenAI / AI",
     "recent_90": 23,
-    "recent_30": 7,
+    "recent_30": 6,
     "total": 184,
     "heat_ratio": 4.08,
     "articles": [
@@ -70,7 +70,7 @@
   {
     "theme": "Corporate Governance",
     "recent_90": 5,
-    "recent_30": 2,
+    "recent_30": 1,
     "total": 121,
     "heat_ratio": 1.35,
     "articles": [
@@ -104,7 +104,7 @@
   {
     "theme": "Musk / Tesla / SpaceX",
     "recent_90": 21,
-    "recent_30": 9,
+    "recent_30": 8,
     "total": 521,
     "heat_ratio": 1.32,
     "articles": [
