@@ -1,11 +1,16 @@
 [
   {
     "theme": "OpenAI / AI",
-    "recent_90": 23,
-    "recent_30": 6,
-    "total": 184,
-    "heat_ratio": 4.08,
+    "recent_90": 24,
+    "recent_30": 7,
+    "total": 185,
+    "heat_ratio": 4.24,
     "articles": [
+      {
+        "d": "2026-12-14",
+        "t": "Nvidia Will Rent Some Chips",
+        "u": "https://newsletterhunt.com/emails/582953"
+      },
       {
         "d": "2026-12-03",
         "t": "You Don\u2019t Have to Vote Your Stock",
@@ -25,11 +30,6 @@
         "d": "2026-11-19",
         "t": "Anthropic Pops",
         "u": "https://newsletterhunt.com/emails/557741"
-      },
-      {
-        "d": "2026-11-17",
-        "t": "The Agents Will Trade the Bonds",
-        "u": "https://newsletterhunt.com/emails/555596"
       }
     ]
   },
@@ -68,6 +68,40 @@
     ]
   },
   {
+    "theme": "Musk / Tesla / SpaceX",
+    "recent_90": 22,
+    "recent_30": 9,
+    "total": 522,
+    "heat_ratio": 1.38,
+    "articles": [
+      {
+        "d": "2026-12-14",
+        "t": "Nvidia Will Rent Some Chips",
+        "u": "https://newsletterhunt.com/emails/582953"
+      },
+      {
+        "d": "2026-12-09",
+        "t": "What If the Stocks Are Fake?",
+        "u": "https://newsletterhunt.com/emails/578235"
+      },
+      {
+        "d": "2026-12-07",
+        "t": "The Stock Market Is Open Late Now",
+        "u": "https://newsletterhunt.com/emails/576089"
+      },
+      {
+        "d": "2026-11-30",
+        "t": "You Can Naked Short at Night",
+        "u": "https://newsletterhunt.com/emails/568599"
+      },
+      {
+        "d": "2026-11-24",
+        "t": "Anthropic Drops",
+        "u": "https://newsletterhunt.com/emails/562527"
+      }
+    ]
+  },
+  {
     "theme": "Corporate Governance",
     "recent_90": 5,
     "recent_30": 1,
@@ -102,16 +136,21 @@
     ]
   },
   {
-    "theme": "Musk / Tesla / SpaceX",
-    "recent_90": 21,
-    "recent_30": 8,
-    "total": 521,
-    "heat_ratio": 1.32,
+    "theme": "M&A / Mergers",
+    "recent_90": 14,
+    "recent_30": 5,
+    "total": 400,
+    "heat_ratio": 1.14,
     "articles": [
       {
-        "d": "2026-12-09",
-        "t": "What If the Stocks Are Fake?",
-        "u": "https://newsletterhunt.com/emails/578235"
+        "d": "2026-12-14",
+        "t": "Nvidia Will Rent Some Chips",
+        "u": "https://newsletterhunt.com/emails/582953"
+      },
+      {
+        "d": "2026-12-10",
+        "t": "You Can Text About Work Now",
+        "u": "https://newsletterhunt.com/emails/579391"
       },
       {
         "d": "2026-12-07",
@@ -119,19 +158,14 @@
         "u": "https://newsletterhunt.com/emails/576089"
       },
       {
-        "d": "2026-11-30",
-        "t": "You Can Naked Short at Night",
-        "u": "https://newsletterhunt.com/emails/568599"
+        "d": "2026-12-01",
+        "t": "All the Bonds Are for AI",
+        "u": "https://newsletterhunt.com/emails/569786"
       },
       {
-        "d": "2026-11-24",
-        "t": "Anthropic Drops",
-        "u": "https://newsletterhunt.com/emails/562527"
-      },
-      {
-        "d": "2026-11-23",
-        "t": "Jensen\u2019s Candor Is Satisfactory Now",
-        "u": "https://newsletterhunt.com/emails/561504"
+        "d": "2026-11-20",
+        "t": "The Podcast: Fakeovers",
+        "u": "https://newsletterhunt.com/emails/558830"
       }
     ]
   },
@@ -172,7 +206,7 @@
   {
     "theme": "IPOs / Capital Markets",
     "recent_90": 8,
-    "recent_30": 4,
+    "recent_30": 3,
     "total": 232,
     "heat_ratio": 1.13,
     "articles": [
@@ -268,40 +302,6 @@
         "d": "2026-11-30",
         "t": "You Can Naked Short at Night",
         "u": "https://newsletterhunt.com/emails/568599"
-      }
-    ]
-  },
-  {
-    "theme": "M&A / Mergers",
-    "recent_90": 13,
-    "recent_30": 4,
-    "total": 399,
-    "heat_ratio": 1.06,
-    "articles": [
-      {
-        "d": "2026-12-10",
-        "t": "You Can Text About Work Now",
-        "u": "https://newsletterhunt.com/emails/579391"
-      },
-      {
-        "d": "2026-12-07",
-        "t": "The Stock Market Is Open Late Now",
-        "u": "https://newsletterhunt.com/emails/576089"
-      },
-      {
-        "d": "2026-12-01",
-        "t": "All the Bonds Are for AI",
-        "u": "https://newsletterhunt.com/emails/569786"
-      },
-      {
-        "d": "2026-11-20",
-        "t": "The Podcast: Fakeovers",
-        "u": "https://newsletterhunt.com/emails/558830"
-      },
-      {
-        "d": "2026-11-06",
-        "t": "The Podcast: Friend Acquisition Rate",
-        "u": "https://newsletterhunt.com/emails/545366"
       }
     ]
   },
