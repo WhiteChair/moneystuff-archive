@@ -35,11 +35,16 @@
   },
   {
     "theme": "Options / Derivatives",
-    "recent_90": 14,
-    "recent_30": 0,
-    "total": 151,
-    "heat_ratio": 3.03,
+    "recent_90": 15,
+    "recent_30": 1,
+    "total": 152,
+    "heat_ratio": 3.22,
     "articles": [
+      {
+        "d": "2026-12-15",
+        "t": "Jane Street\u2019s US Options Trade Is Good Too",
+        "u": "https://newsletterhunt.com/emails/583944"
+      },
       {
         "d": "2026-11-04",
         "t": "The Midterm Predictions Were Good",
@@ -59,21 +64,21 @@
         "d": "2026-10-22",
         "t": "Zuckerberg Wants to Keep His Votes",
         "u": "https://newsletterhunt.com/emails/533488"
-      },
-      {
-        "d": "2026-10-19",
-        "t": "Universal Basic AI",
-        "u": "https://newsletterhunt.com/emails/531044"
       }
     ]
   },
   {
     "theme": "Musk / Tesla / SpaceX",
-    "recent_90": 22,
-    "recent_30": 9,
-    "total": 522,
-    "heat_ratio": 1.38,
+    "recent_90": 23,
+    "recent_30": 10,
+    "total": 523,
+    "heat_ratio": 1.44,
     "articles": [
+      {
+        "d": "2026-12-15",
+        "t": "Jane Street\u2019s US Options Trade Is Good Too",
+        "u": "https://newsletterhunt.com/emails/583944"
+      },
       {
         "d": "2026-12-14",
         "t": "Nvidia Will Rent Some Chips",
@@ -93,11 +98,6 @@
         "d": "2026-11-30",
         "t": "You Can Naked Short at Night",
         "u": "https://newsletterhunt.com/emails/568599"
-      },
-      {
-        "d": "2026-11-24",
-        "t": "Anthropic Drops",
-        "u": "https://newsletterhunt.com/emails/562527"
       }
     ]
   },
@@ -137,11 +137,16 @@
   },
   {
     "theme": "M&A / Mergers",
-    "recent_90": 14,
-    "recent_30": 5,
-    "total": 400,
-    "heat_ratio": 1.14,
+    "recent_90": 15,
+    "recent_30": 6,
+    "total": 401,
+    "heat_ratio": 1.22,
     "articles": [
+      {
+        "d": "2026-12-15",
+        "t": "Jane Street\u2019s US Options Trade Is Good Too",
+        "u": "https://newsletterhunt.com/emails/583944"
+      },
       {
         "d": "2026-12-14",
         "t": "Nvidia Will Rent Some Chips",
@@ -161,11 +166,6 @@
         "d": "2026-12-01",
         "t": "All the Bonds Are for AI",
         "u": "https://newsletterhunt.com/emails/569786"
-      },
-      {
-        "d": "2026-11-20",
-        "t": "The Podcast: Fakeovers",
-        "u": "https://newsletterhunt.com/emails/558830"
       }
     ]
   },
