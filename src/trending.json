@@ -2,7 +2,7 @@
   {
     "theme": "OpenAI / AI",
     "recent_90": 24,
-    "recent_30": 7,
+    "recent_30": 6,
     "total": 185,
     "heat_ratio": 4.24,
     "articles": [
@@ -38,7 +38,7 @@
     "recent_90": 15,
     "recent_30": 1,
     "total": 152,
-    "heat_ratio": 3.22,
+    "heat_ratio": 3.23,
     "articles": [
       {
         "d": "2026-12-15",
@@ -70,7 +70,7 @@
   {
     "theme": "Musk / Tesla / SpaceX",
     "recent_90": 23,
-    "recent_30": 10,
+    "recent_30": 9,
     "total": 523,
     "heat_ratio": 1.44,
     "articles": [
@@ -104,7 +104,7 @@
   {
     "theme": "Corporate Governance",
     "recent_90": 5,
-    "recent_30": 1,
+    "recent_30": 0,
     "total": 121,
     "heat_ratio": 1.35,
     "articles": [
@@ -137,11 +137,16 @@
   },
   {
     "theme": "M&A / Mergers",
-    "recent_90": 15,
-    "recent_30": 6,
-    "total": 401,
-    "heat_ratio": 1.22,
+    "recent_90": 16,
+    "recent_30": 7,
+    "total": 402,
+    "heat_ratio": 1.3,
     "articles": [
+      {
+        "d": "2026-12-16",
+        "t": "Who Controls Vail Resorts?",
+        "u": "https://newsletterhunt.com/emails/585231"
+      },
       {
         "d": "2026-12-15",
         "t": "Jane Street\u2019s US Options Trade Is Good Too",
@@ -161,21 +166,21 @@
         "d": "2026-12-07",
         "t": "The Stock Market Is Open Late Now",
         "u": "https://newsletterhunt.com/emails/576089"
-      },
-      {
-        "d": "2026-12-01",
-        "t": "All the Bonds Are for AI",
-        "u": "https://newsletterhunt.com/emails/569786"
       }
     ]
   },
   {
     "theme": "Securities Fraud",
-    "recent_90": 18,
-    "recent_30": 7,
-    "total": 519,
-    "heat_ratio": 1.13,
+    "recent_90": 19,
+    "recent_30": 8,
+    "total": 520,
+    "heat_ratio": 1.19,
     "articles": [
+      {
+        "d": "2026-12-16",
+        "t": "Who Controls Vail Resorts?",
+        "u": "https://newsletterhunt.com/emails/585231"
+      },
       {
         "d": "2026-12-11",
         "t": "The Podcast: Lunch With Levine",
@@ -195,11 +200,6 @@
         "d": "2026-12-07",
         "t": "The Stock Market Is Open Late Now",
         "u": "https://newsletterhunt.com/emails/576089"
-      },
-      {
-        "d": "2026-12-04",
-        "t": "Alpha Never Sleeps",
-        "u": "https://newsletterhunt.com/emails/573219"
       }
     ]
   },
@@ -375,11 +375,16 @@
   },
   {
     "theme": "Regulation / SEC",
-    "recent_90": 15,
-    "recent_30": 6,
-    "total": 630,
-    "heat_ratio": 0.78,
+    "recent_90": 16,
+    "recent_30": 7,
+    "total": 631,
+    "heat_ratio": 0.83,
     "articles": [
+      {
+        "d": "2026-12-16",
+        "t": "Who Controls Vail Resorts?",
+        "u": "https://newsletterhunt.com/emails/585231"
+      },
       {
         "d": "2026-12-10",
         "t": "You Can Text About Work Now",
@@ -399,11 +404,6 @@
         "d": "2026-12-03",
         "t": "You Don\u2019t Have to Vote Your Stock",
         "u": "https://newsletterhunt.com/emails/572096"
-      },
-      {
-        "d": "2026-12-02",
-        "t": "The Muni Bond Rates Were Too High",
-        "u": "https://newsletterhunt.com/emails/570908"
       }
     ]
   },
