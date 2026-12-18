@@ -1,11 +1,16 @@
 [
   {
     "theme": "OpenAI / AI",
-    "recent_90": 24,
+    "recent_90": 25,
     "recent_30": 6,
-    "total": 185,
-    "heat_ratio": 4.24,
+    "total": 186,
+    "heat_ratio": 4.4,
     "articles": [
+      {
+        "d": "2026-12-17",
+        "t": "Empty Voting",
+        "u": "https://newsletterhunt.com/emails/586088"
+      },
       {
         "d": "2026-12-14",
         "t": "Nvidia Will Rent Some Chips",
@@ -25,11 +30,6 @@
         "d": "2026-11-23",
         "t": "Jensen\u2019s Candor Is Satisfactory Now",
         "u": "https://newsletterhunt.com/emails/561504"
-      },
-      {
-        "d": "2026-11-19",
-        "t": "Anthropic Pops",
-        "u": "https://newsletterhunt.com/emails/557741"
       }
     ]
   },
@@ -70,7 +70,7 @@
   {
     "theme": "Musk / Tesla / SpaceX",
     "recent_90": 23,
-    "recent_30": 9,
+    "recent_30": 8,
     "total": 523,
     "heat_ratio": 1.44,
     "articles": [
@@ -274,7 +274,7 @@
   {
     "theme": "Crypto / Blockchain",
     "recent_90": 19,
-    "recent_30": 7,
+    "recent_30": 6,
     "total": 573,
     "heat_ratio": 1.08,
     "articles": [
@@ -341,11 +341,16 @@
   },
   {
     "theme": "Hedge Funds / PE",
-    "recent_90": 7,
-    "recent_30": 0,
-    "total": 261,
-    "heat_ratio": 0.88,
+    "recent_90": 8,
+    "recent_30": 1,
+    "total": 262,
+    "heat_ratio": 1.0,
     "articles": [
+      {
+        "d": "2026-12-17",
+        "t": "Empty Voting",
+        "u": "https://newsletterhunt.com/emails/586088"
+      },
       {
         "d": "2026-10-20",
         "t": "Someone Has to Take the AI Risk",
@@ -365,21 +370,21 @@
         "d": "2026-10-06",
         "t": "Treasury Futures Might Switch",
         "u": "https://newsletterhunt.com/emails/520287"
-      },
-      {
-        "d": "2026-10-05",
-        "t": "Mergers and Acqui-hires",
-        "u": "https://newsletterhunt.com/emails/519395"
       }
     ]
   },
   {
     "theme": "Regulation / SEC",
-    "recent_90": 16,
-    "recent_30": 7,
-    "total": 631,
-    "heat_ratio": 0.83,
+    "recent_90": 17,
+    "recent_30": 8,
+    "total": 632,
+    "heat_ratio": 0.88,
     "articles": [
+      {
+        "d": "2026-12-17",
+        "t": "Empty Voting",
+        "u": "https://newsletterhunt.com/emails/586088"
+      },
       {
         "d": "2026-12-16",
         "t": "Who Controls Vail Resorts?",
@@ -399,11 +404,6 @@
         "d": "2026-12-08",
         "t": "Gatekeeping the Pump-and-Dumps",
         "u": "https://newsletterhunt.com/emails/576914"
-      },
-      {
-        "d": "2026-12-03",
-        "t": "You Don\u2019t Have to Vote Your Stock",
-        "u": "https://newsletterhunt.com/emails/572096"
       }
     ]
   },
