@@ -171,11 +171,16 @@
   },
   {
     "theme": "Securities Fraud",
-    "recent_90": 19,
+    "recent_90": 20,
     "recent_30": 8,
-    "total": 520,
-    "heat_ratio": 1.19,
+    "total": 521,
+    "heat_ratio": 1.26,
     "articles": [
+      {
+        "d": "2026-12-18",
+        "t": "The Podcast: Indentured Servertude",
+        "u": "https://newsletterhunt.com/emails/587047"
+      },
       {
         "d": "2026-12-16",
         "t": "Who Controls Vail Resorts?",
@@ -195,11 +200,6 @@
         "d": "2026-12-08",
         "t": "Gatekeeping the Pump-and-Dumps",
         "u": "https://newsletterhunt.com/emails/576914"
-      },
-      {
-        "d": "2026-12-07",
-        "t": "The Stock Market Is Open Late Now",
-        "u": "https://newsletterhunt.com/emails/576089"
       }
     ]
   },
@@ -240,9 +240,9 @@
   {
     "theme": "Insider Trading",
     "recent_90": 5,
-    "recent_30": 1,
+    "recent_30": 0,
     "total": 148,
-    "heat_ratio": 1.1,
+    "heat_ratio": 1.11,
     "articles": [
       {
         "d": "2026-11-18",
@@ -376,7 +376,7 @@
   {
     "theme": "Regulation / SEC",
     "recent_90": 17,
-    "recent_30": 8,
+    "recent_30": 7,
     "total": 632,
     "heat_ratio": 0.88,
     "articles": [
