@@ -1,10 +1,10 @@
 [
   {
     "theme": "OpenAI / AI",
-    "recent_90": 25,
+    "recent_90": 24,
     "recent_30": 5,
     "total": 186,
-    "heat_ratio": 4.4,
+    "heat_ratio": 4.23,
     "articles": [
       {
         "d": "2026-12-17",
@@ -35,10 +35,10 @@
   },
   {
     "theme": "Options / Derivatives",
-    "recent_90": 15,
+    "recent_90": 13,
     "recent_30": 1,
     "total": 152,
-    "heat_ratio": 3.23,
+    "heat_ratio": 2.8,
     "articles": [
       {
         "d": "2026-12-15",
@@ -137,10 +137,10 @@
   },
   {
     "theme": "M&A / Mergers",
-    "recent_90": 16,
+    "recent_90": 15,
     "recent_30": 6,
     "total": 402,
-    "heat_ratio": 1.3,
+    "heat_ratio": 1.22,
     "articles": [
       {
         "d": "2026-12-16",
@@ -171,10 +171,10 @@
   },
   {
     "theme": "Securities Fraud",
-    "recent_90": 20,
+    "recent_90": 19,
     "recent_30": 8,
     "total": 521,
-    "heat_ratio": 1.26,
+    "heat_ratio": 1.19,
     "articles": [
       {
         "d": "2026-12-18",
@@ -238,45 +238,11 @@
     ]
   },
   {
-    "theme": "Insider Trading",
-    "recent_90": 5,
-    "recent_30": 0,
-    "total": 148,
-    "heat_ratio": 1.11,
-    "articles": [
-      {
-        "d": "2026-11-18",
-        "t": "A Lot of People Want Anthropic Stock",
-        "u": "https://newsletterhunt.com/emails/556685"
-      },
-      {
-        "d": "2026-11-09",
-        "t": "Is the Nvidia Affair Securities Fraud?",
-        "u": "https://newsletterhunt.com/emails/548072"
-      },
-      {
-        "d": "2026-10-15",
-        "t": "Private Markets Are the New AI Markets",
-        "u": "https://newsletterhunt.com/emails/528074"
-      },
-      {
-        "d": "2026-09-24",
-        "t": "Morgan Stanley Leaked Some Deals",
-        "u": "https://newsletterhunt.com/emails/507218"
-      },
-      {
-        "d": "2026-09-22",
-        "t": "Not All the Susquehanna Puts Were Bad",
-        "u": "https://newsletterhunt.com/emails/504628"
-      }
-    ]
-  },
-  {
     "theme": "Crypto / Blockchain",
-    "recent_90": 19,
+    "recent_90": 16,
     "recent_30": 6,
     "total": 573,
-    "heat_ratio": 1.09,
+    "heat_ratio": 0.91,
     "articles": [
       {
         "d": "2026-12-10",
@@ -306,45 +272,40 @@
     ]
   },
   {
-    "theme": "Legal / Courts",
-    "recent_90": 6,
-    "recent_30": 2,
-    "total": 190,
-    "heat_ratio": 1.03,
+    "theme": "Insider Trading",
+    "recent_90": 4,
+    "recent_30": 0,
+    "total": 148,
+    "heat_ratio": 0.88,
     "articles": [
       {
-        "d": "2026-12-02",
-        "t": "The Muni Bond Rates Were Too High",
-        "u": "https://newsletterhunt.com/emails/570908"
+        "d": "2026-11-18",
+        "t": "A Lot of People Want Anthropic Stock",
+        "u": "https://newsletterhunt.com/emails/556685"
       },
       {
-        "d": "2026-11-30",
-        "t": "You Can Naked Short at Night",
-        "u": "https://newsletterhunt.com/emails/568599"
+        "d": "2026-11-09",
+        "t": "Is the Nvidia Affair Securities Fraud?",
+        "u": "https://newsletterhunt.com/emails/548072"
       },
       {
-        "d": "2026-11-04",
-        "t": "The Midterm Predictions Were Good",
-        "u": "https://newsletterhunt.com/emails/543914"
+        "d": "2026-10-15",
+        "t": "Private Markets Are the New AI Markets",
+        "u": "https://newsletterhunt.com/emails/528074"
       },
       {
-        "d": "2026-10-13",
-        "t": "They Found Some Walter Victims",
-        "u": "https://newsletterhunt.com/emails/526424"
-      },
-      {
-        "d": "2026-10-12",
-        "t": "Don\u2019t Bet Against the Sports Bets",
-        "u": "https://newsletterhunt.com/emails/525467"
+        "d": "2026-09-24",
+        "t": "Morgan Stanley Leaked Some Deals",
+        "u": "https://newsletterhunt.com/emails/507218"
       }
     ]
   },
   {
     "theme": "Hedge Funds / PE",
-    "recent_90": 8,
+    "recent_90": 7,
     "recent_30": 1,
     "total": 262,
-    "heat_ratio": 1.0,
+    "heat_ratio": 0.87,
     "articles": [
       {
         "d": "2026-12-17",
@@ -374,11 +335,45 @@
     ]
   },
   {
+    "theme": "Legal / Courts",
+    "recent_90": 5,
+    "recent_30": 2,
+    "total": 190,
+    "heat_ratio": 0.86,
+    "articles": [
+      {
+        "d": "2026-12-02",
+        "t": "The Muni Bond Rates Were Too High",
+        "u": "https://newsletterhunt.com/emails/570908"
+      },
+      {
+        "d": "2026-11-30",
+        "t": "You Can Naked Short at Night",
+        "u": "https://newsletterhunt.com/emails/568599"
+      },
+      {
+        "d": "2026-11-04",
+        "t": "The Midterm Predictions Were Good",
+        "u": "https://newsletterhunt.com/emails/543914"
+      },
+      {
+        "d": "2026-10-13",
+        "t": "They Found Some Walter Victims",
+        "u": "https://newsletterhunt.com/emails/526424"
+      },
+      {
+        "d": "2026-10-12",
+        "t": "Don\u2019t Bet Against the Sports Bets",
+        "u": "https://newsletterhunt.com/emails/525467"
+      }
+    ]
+  },
+  {
     "theme": "Regulation / SEC",
-    "recent_90": 17,
+    "recent_90": 15,
     "recent_30": 7,
     "total": 632,
-    "heat_ratio": 0.88,
+    "heat_ratio": 0.78,
     "articles": [
       {
         "d": "2026-12-17",
