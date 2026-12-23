@@ -136,40 +136,6 @@
     ]
   },
   {
-    "theme": "M&A / Mergers",
-    "recent_90": 15,
-    "recent_30": 6,
-    "total": 402,
-    "heat_ratio": 1.22,
-    "articles": [
-      {
-        "d": "2026-12-16",
-        "t": "Who Controls Vail Resorts?",
-        "u": "https://newsletterhunt.com/emails/585231"
-      },
-      {
-        "d": "2026-12-15",
-        "t": "Jane Street\u2019s US Options Trade Is Good Too",
-        "u": "https://newsletterhunt.com/emails/583944"
-      },
-      {
-        "d": "2026-12-14",
-        "t": "Nvidia Will Rent Some Chips",
-        "u": "https://newsletterhunt.com/emails/582953"
-      },
-      {
-        "d": "2026-12-10",
-        "t": "You Can Text About Work Now",
-        "u": "https://newsletterhunt.com/emails/579391"
-      },
-      {
-        "d": "2026-12-07",
-        "t": "The Stock Market Is Open Late Now",
-        "u": "https://newsletterhunt.com/emails/576089"
-      }
-    ]
-  },
-  {
     "theme": "Securities Fraud",
     "recent_90": 19,
     "recent_30": 8,
@@ -200,6 +166,40 @@
         "d": "2026-12-08",
         "t": "Gatekeeping the Pump-and-Dumps",
         "u": "https://newsletterhunt.com/emails/576914"
+      }
+    ]
+  },
+  {
+    "theme": "M&A / Mergers",
+    "recent_90": 14,
+    "recent_30": 6,
+    "total": 402,
+    "heat_ratio": 1.14,
+    "articles": [
+      {
+        "d": "2026-12-16",
+        "t": "Who Controls Vail Resorts?",
+        "u": "https://newsletterhunt.com/emails/585231"
+      },
+      {
+        "d": "2026-12-15",
+        "t": "Jane Street\u2019s US Options Trade Is Good Too",
+        "u": "https://newsletterhunt.com/emails/583944"
+      },
+      {
+        "d": "2026-12-14",
+        "t": "Nvidia Will Rent Some Chips",
+        "u": "https://newsletterhunt.com/emails/582953"
+      },
+      {
+        "d": "2026-12-10",
+        "t": "You Can Text About Work Now",
+        "u": "https://newsletterhunt.com/emails/579391"
+      },
+      {
+        "d": "2026-12-07",
+        "t": "The Stock Market Is Open Late Now",
+        "u": "https://newsletterhunt.com/emails/576089"
       }
     ]
   },
@@ -276,7 +276,7 @@
     "recent_90": 4,
     "recent_30": 0,
     "total": 148,
-    "heat_ratio": 0.88,
+    "heat_ratio": 0.89,
     "articles": [
       {
         "d": "2026-11-18",
@@ -305,7 +305,7 @@
     "recent_90": 7,
     "recent_30": 1,
     "total": 262,
-    "heat_ratio": 0.87,
+    "heat_ratio": 0.88,
     "articles": [
       {
         "d": "2026-12-17",
@@ -370,10 +370,10 @@
   },
   {
     "theme": "Regulation / SEC",
-    "recent_90": 15,
+    "recent_90": 14,
     "recent_30": 7,
     "total": 632,
-    "heat_ratio": 0.78,
+    "heat_ratio": 0.73,
     "articles": [
       {
         "d": "2026-12-17",
@@ -437,16 +437,10 @@
   },
   {
     "theme": "Fed / Central Banks",
-    "recent_90": 1,
+    "recent_90": 0,
     "recent_30": 0,
     "total": 157,
-    "heat_ratio": 0.21,
-    "articles": [
-      {
-        "d": "2026-09-23",
-        "t": "Kalshi Levers the Predictions",
-        "u": "https://newsletterhunt.com/emails/506063"
-      }
-    ]
+    "heat_ratio": 0.0,
+    "articles": []
   }
 ]
