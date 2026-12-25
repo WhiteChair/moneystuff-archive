@@ -2,7 +2,7 @@
   {
     "theme": "OpenAI / AI",
     "recent_90": 24,
-    "recent_30": 4,
+    "recent_30": 3,
     "total": 186,
     "heat_ratio": 4.23,
     "articles": [
@@ -70,7 +70,7 @@
   {
     "theme": "Musk / Tesla / SpaceX",
     "recent_90": 23,
-    "recent_30": 6,
+    "recent_30": 5,
     "total": 523,
     "heat_ratio": 1.44,
     "articles": [
@@ -140,7 +140,7 @@
     "recent_90": 19,
     "recent_30": 7,
     "total": 521,
-    "heat_ratio": 1.19,
+    "heat_ratio": 1.2,
     "articles": [
       {
         "d": "2026-12-18",
@@ -240,9 +240,9 @@
   {
     "theme": "Crypto / Blockchain",
     "recent_90": 16,
-    "recent_30": 6,
+    "recent_30": 5,
     "total": 573,
-    "heat_ratio": 0.91,
+    "heat_ratio": 0.92,
     "articles": [
       {
         "d": "2026-12-10",
