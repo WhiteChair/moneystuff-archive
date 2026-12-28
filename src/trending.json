@@ -1,10 +1,10 @@
 [
   {
     "theme": "OpenAI / AI",
-    "recent_90": 24,
+    "recent_90": 23,
     "recent_30": 3,
     "total": 186,
-    "heat_ratio": 4.23,
+    "heat_ratio": 4.06,
     "articles": [
       {
         "d": "2026-12-17",
@@ -35,10 +35,10 @@
   },
   {
     "theme": "Options / Derivatives",
-    "recent_90": 12,
+    "recent_90": 11,
     "recent_30": 1,
     "total": 152,
-    "heat_ratio": 2.59,
+    "heat_ratio": 2.37,
     "articles": [
       {
         "d": "2026-12-15",
@@ -69,10 +69,10 @@
   },
   {
     "theme": "Musk / Tesla / SpaceX",
-    "recent_90": 23,
+    "recent_90": 22,
     "recent_30": 5,
     "total": 523,
-    "heat_ratio": 1.44,
+    "heat_ratio": 1.38,
     "articles": [
       {
         "d": "2026-12-15",
@@ -392,7 +392,7 @@
     "recent_90": 3,
     "recent_30": 0,
     "total": 148,
-    "heat_ratio": 0.66,
+    "heat_ratio": 0.67,
     "articles": [
       {
         "d": "2026-11-18",
