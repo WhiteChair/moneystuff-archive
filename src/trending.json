@@ -68,45 +68,11 @@
     ]
   },
   {
-    "theme": "Corporate Governance",
-    "recent_90": 5,
-    "recent_30": 0,
-    "total": 121,
-    "heat_ratio": 1.36,
-    "articles": [
-      {
-        "d": "2026-11-16",
-        "t": "People Miss Jensen Huang Already",
-        "u": "https://newsletterhunt.com/emails/554672"
-      },
-      {
-        "d": "2026-11-12",
-        "t": "Nvidia\u2019s Board Had to Do Something",
-        "u": "https://newsletterhunt.com/emails/550976"
-      },
-      {
-        "d": "2026-10-30",
-        "t": "The Podcast: Artisanal Human Podcast",
-        "u": "https://newsletterhunt.com/emails/540020"
-      },
-      {
-        "d": "2026-10-20",
-        "t": "Someone Has to Take the AI Risk",
-        "u": "https://newsletterhunt.com/emails/531968"
-      },
-      {
-        "d": "2026-10-01",
-        "t": "Opening Private Markets to the Public",
-        "u": "https://newsletterhunt.com/emails/515105"
-      }
-    ]
-  },
-  {
     "theme": "Musk / Tesla / SpaceX",
-    "recent_90": 21,
-    "recent_30": 5,
+    "recent_90": 20,
+    "recent_30": 4,
     "total": 523,
-    "heat_ratio": 1.32,
+    "heat_ratio": 1.26,
     "articles": [
       {
         "d": "2026-12-15",
@@ -238,9 +204,38 @@
     ]
   },
   {
+    "theme": "Corporate Governance",
+    "recent_90": 4,
+    "recent_30": 0,
+    "total": 121,
+    "heat_ratio": 1.09,
+    "articles": [
+      {
+        "d": "2026-11-16",
+        "t": "People Miss Jensen Huang Already",
+        "u": "https://newsletterhunt.com/emails/554672"
+      },
+      {
+        "d": "2026-11-12",
+        "t": "Nvidia\u2019s Board Had to Do Something",
+        "u": "https://newsletterhunt.com/emails/550976"
+      },
+      {
+        "d": "2026-10-30",
+        "t": "The Podcast: Artisanal Human Podcast",
+        "u": "https://newsletterhunt.com/emails/540020"
+      },
+      {
+        "d": "2026-10-20",
+        "t": "Someone Has to Take the AI Risk",
+        "u": "https://newsletterhunt.com/emails/531968"
+      }
+    ]
+  },
+  {
     "theme": "Crypto / Blockchain",
     "recent_90": 15,
-    "recent_30": 5,
+    "recent_30": 4,
     "total": 573,
     "heat_ratio": 0.86,
     "articles": [
@@ -274,7 +269,7 @@
   {
     "theme": "Legal / Courts",
     "recent_90": 5,
-    "recent_30": 2,
+    "recent_30": 1,
     "total": 190,
     "heat_ratio": 0.86,
     "articles": [
@@ -340,11 +335,35 @@
     ]
   },
   {
+    "theme": "Insider Trading",
+    "recent_90": 3,
+    "recent_30": 0,
+    "total": 148,
+    "heat_ratio": 0.67,
+    "articles": [
+      {
+        "d": "2026-11-18",
+        "t": "A Lot of People Want Anthropic Stock",
+        "u": "https://newsletterhunt.com/emails/556685"
+      },
+      {
+        "d": "2026-11-09",
+        "t": "Is the Nvidia Affair Securities Fraud?",
+        "u": "https://newsletterhunt.com/emails/548072"
+      },
+      {
+        "d": "2026-10-15",
+        "t": "Private Markets Are the New AI Markets",
+        "u": "https://newsletterhunt.com/emails/528074"
+      }
+    ]
+  },
+  {
     "theme": "Regulation / SEC",
-    "recent_90": 13,
+    "recent_90": 12,
     "recent_30": 7,
     "total": 632,
-    "heat_ratio": 0.68,
+    "heat_ratio": 0.62,
     "articles": [
       {
         "d": "2026-12-17",
@@ -370,30 +389,6 @@
         "d": "2026-12-08",
         "t": "Gatekeeping the Pump-and-Dumps",
         "u": "https://newsletterhunt.com/emails/576914"
-      }
-    ]
-  },
-  {
-    "theme": "Insider Trading",
-    "recent_90": 3,
-    "recent_30": 0,
-    "total": 148,
-    "heat_ratio": 0.67,
-    "articles": [
-      {
-        "d": "2026-11-18",
-        "t": "A Lot of People Want Anthropic Stock",
-        "u": "https://newsletterhunt.com/emails/556685"
-      },
-      {
-        "d": "2026-11-09",
-        "t": "Is the Nvidia Affair Securities Fraud?",
-        "u": "https://newsletterhunt.com/emails/548072"
-      },
-      {
-        "d": "2026-10-15",
-        "t": "Private Markets Are the New AI Markets",
-        "u": "https://newsletterhunt.com/emails/528074"
       }
     ]
   },
