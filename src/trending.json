@@ -4,7 +4,7 @@
     "recent_90": 22,
     "recent_30": 3,
     "total": 186,
-    "heat_ratio": 3.88,
+    "heat_ratio": 3.89,
     "articles": [
       {
         "d": "2026-12-17",
@@ -104,7 +104,7 @@
   {
     "theme": "M&A / Mergers",
     "recent_90": 14,
-    "recent_30": 6,
+    "recent_30": 5,
     "total": 402,
     "heat_ratio": 1.14,
     "articles": [
@@ -132,40 +132,6 @@
         "d": "2026-12-07",
         "t": "The Stock Market Is Open Late Now",
         "u": "https://newsletterhunt.com/emails/576089"
-      }
-    ]
-  },
-  {
-    "theme": "Securities Fraud",
-    "recent_90": 18,
-    "recent_30": 7,
-    "total": 521,
-    "heat_ratio": 1.13,
-    "articles": [
-      {
-        "d": "2026-12-18",
-        "t": "The Podcast: Indentured Servertude",
-        "u": "https://newsletterhunt.com/emails/587047"
-      },
-      {
-        "d": "2026-12-16",
-        "t": "Who Controls Vail Resorts?",
-        "u": "https://newsletterhunt.com/emails/585231"
-      },
-      {
-        "d": "2026-12-11",
-        "t": "The Podcast: Lunch With Levine",
-        "u": "https://newsletterhunt.com/emails/580303"
-      },
-      {
-        "d": "2026-12-09",
-        "t": "What If the Stocks Are Fake?",
-        "u": "https://newsletterhunt.com/emails/578235"
-      },
-      {
-        "d": "2026-12-08",
-        "t": "Gatekeeping the Pump-and-Dumps",
-        "u": "https://newsletterhunt.com/emails/576914"
       }
     ]
   },
@@ -233,9 +199,43 @@
     ]
   },
   {
+    "theme": "Securities Fraud",
+    "recent_90": 17,
+    "recent_30": 7,
+    "total": 521,
+    "heat_ratio": 1.07,
+    "articles": [
+      {
+        "d": "2026-12-18",
+        "t": "The Podcast: Indentured Servertude",
+        "u": "https://newsletterhunt.com/emails/587047"
+      },
+      {
+        "d": "2026-12-16",
+        "t": "Who Controls Vail Resorts?",
+        "u": "https://newsletterhunt.com/emails/585231"
+      },
+      {
+        "d": "2026-12-11",
+        "t": "The Podcast: Lunch With Levine",
+        "u": "https://newsletterhunt.com/emails/580303"
+      },
+      {
+        "d": "2026-12-09",
+        "t": "What If the Stocks Are Fake?",
+        "u": "https://newsletterhunt.com/emails/578235"
+      },
+      {
+        "d": "2026-12-08",
+        "t": "Gatekeeping the Pump-and-Dumps",
+        "u": "https://newsletterhunt.com/emails/576914"
+      }
+    ]
+  },
+  {
     "theme": "Crypto / Blockchain",
     "recent_90": 15,
-    "recent_30": 4,
+    "recent_30": 3,
     "total": 573,
     "heat_ratio": 0.86,
     "articles": [
@@ -395,7 +395,7 @@
   {
     "theme": "Bankruptcy",
     "recent_90": 2,
-    "recent_30": 1,
+    "recent_30": 0,
     "total": 196,
     "heat_ratio": 0.34,
     "articles": [
