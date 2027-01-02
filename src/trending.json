@@ -235,7 +235,7 @@
   {
     "theme": "Crypto / Blockchain",
     "recent_90": 15,
-    "recent_30": 3,
+    "recent_30": 2,
     "total": 573,
     "heat_ratio": 0.86,
     "articles": [
@@ -269,7 +269,7 @@
   {
     "theme": "Legal / Courts",
     "recent_90": 5,
-    "recent_30": 1,
+    "recent_30": 0,
     "total": 190,
     "heat_ratio": 0.86,
     "articles": [
@@ -361,7 +361,7 @@
   {
     "theme": "Regulation / SEC",
     "recent_90": 12,
-    "recent_30": 7,
+    "recent_30": 6,
     "total": 632,
     "heat_ratio": 0.62,
     "articles": [
